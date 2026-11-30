@@ -41,7 +41,7 @@
     /* A real piece: Obsidian Sparkle. (Not wrapped in p(), so it is not marked as a placeholder.) */
     {
       id: "obsidian-sparkle", slug: "obsidian-sparkle",
-      name: "Obsidian Sparkle", type: "Full-length top", price: 79, badge: "New", featured: true,
+      name: "Obsidian Sparkle", type: "Full-length top", line: "Stepping Stone", price: 79, badge: "New", featured: true,
       sizes: SIZES,
       description: "A full-length top in deep obsidian black, with a high neckline and wide bell sleeves finished in sequin lace. Full coverage that still catches the light when you move. Handmade in Melbourne.",
       specs: [
