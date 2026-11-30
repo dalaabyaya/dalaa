@@ -440,7 +440,8 @@ philo = head("Philosophy of Dalaa | Dalaa by Aya",
 <section class="philo">
   <span class="ghost" data-speed="-0.14" aria-hidden="true">i</span>
   <div class="wrap">
-    <p class="philo-lead sx">The all or nothing rhetoric that is heavily prevalent in Islamic discourse. It is especially present in regard to women’s modesty that I’m sure we’re all sick of hearing.</p>
+    <p class="philo-lead sx">There is an all or nothing rhetoric that is heavily prevalent in Islamic discourse regarding modesty. It is especially present in regard to women’s clothing.</p>
+    <p class="sx">The issue with this is that it frames the nuanced issue of modesty with two extremes. All, or nothing.</p>
     <p class="sx">If you spilled some of your tea you’re not gonna throw the mug on the floor and break it. If you slept in and missed fajr, you’re not going to skip the rest of the prayers of the day.</p>
     <p class="philo-q sx">So why when it comes to dressing modestly, the same mindset is pre-established.</p>
   </div>
