@@ -7,7 +7,7 @@
    For each product:
      id, slug        unique, lowercase, no spaces (slug is used in the link)
      name            product name
-     type            e.g. "Dress", "Full-length top", "Skirt"
+     type            e.g. "Abaya", "Full-length top", "Skirt"
      line            optional clothing line, e.g. "Stepping Stone" (see settings.js → clothingLines)
      price           number in AUD, e.g. 129. Leave null while unknown.
      badge           "New", "Bestseller" or ""
@@ -30,8 +30,8 @@
 
   window.DALAA_PRODUCTS = [
     p({
-      id: "ph-01", slug: "placeholder-dress-01",
-      name: "Placeholder Dress 01", type: "Dress", price: null, badge: "New", featured: true,
+      id: "ph-01", slug: "placeholder-abaya-01",
+      name: "Placeholder Abaya 01", type: "Abaya", price: null, badge: "New", featured: true,
       description: "Placeholder product. Replace this with your real description: the silhouette, the details, how it moves.",
       colors: [
         { name: "Fuchsia (placeholder)", hex: "#D6246E", images: [], stock: { XS: 3, S: 5, M: 5, L: 2, XL: 0 } },
@@ -96,8 +96,8 @@
       ]
     }),
     p({
-      id: "ph-04", slug: "placeholder-dress-04",
-      name: "Placeholder Dress 04", type: "Dress", price: null, badge: "New", featured: true,
+      id: "ph-04", slug: "placeholder-abaya-04",
+      name: "Placeholder Abaya 04", type: "Abaya", price: null, badge: "New", featured: true,
       description: "Placeholder product. Replace this with your real description.",
       colors: [
         { name: "Cherry (placeholder)", hex: "#B3122E", images: [], stock: { XS: 2, S: 3, M: 3, L: 3, XL: 1 } },

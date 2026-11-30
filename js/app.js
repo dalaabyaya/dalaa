@@ -260,7 +260,7 @@
       out.innerHTML = hits.length ? hits.map(function (p) {
         var c = p.colors[firstAvailableColor(p)];
         return '<a href="product.html?p=' + esc(p.slug) + '">' + ((c.images && c.images[0]) ? '<img src="' + esc(c.images[0]) + '" alt="">' : ph(c.hex, "")) + "<span>" + esc(p.name) + "</span>" + priceHTML(p) + "</a>";
-      }).join("") : '<p style="grid-column:1/-1">Nothing matches that yet, gorgeous. Try "dress" or "top".</p>';
+      }).join("") : '<p style="grid-column:1/-1">Nothing matches that yet, gorgeous. Try "abaya" or "top".</p>';
     }
     inp.addEventListener("input", run);
     $("#search-form").addEventListener("submit", function (e) { e.preventDefault(); var q = inp.value.trim(); location.href = "shop.html" + (q ? "?q=" + encodeURIComponent(q) : ""); });

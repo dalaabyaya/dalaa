@@ -182,7 +182,7 @@ phrases = ["Modest, but never ordinary", "Handmade in Melbourne", "A little extr
 tick = "".join(f'<span>{p}</span><img src="assets/img/kiss.png" alt="">' for p in phrases)
 
 home = head("Dalaa by Aya | Handmade modest fashion, Melbourne",
-            "Handmade modest clothing from Melbourne. Dresses and full-length tops with more colour, more character and more you. Modesty at your own accord.",
+            "Handmade modest clothing from Melbourne. Abayas and full-length tops with more colour, more character and more you. Modesty at your own accord.",
             extra=STORY_EXTRA + '<link rel="stylesheet" href="css/home.css">\n', bodyclass=' class="story-dark home-dark"') + f"""
 <div class="thread" aria-hidden="true"><i></i></div>
 <div class="spot" aria-hidden="true"></div>
@@ -276,7 +276,7 @@ write("index.html", home)
 
 # ------------------------------------------------------------------ SHOP
 shop = head("Shop the Collection | Dalaa by Aya",
-            "Browse handmade modest dresses, full-length tops and more from Dalaa by Aya, Melbourne. Filter by size, colour, price and type.") + f"""
+            "Browse handmade modest abayas, full-length tops and more from Dalaa by Aya, Melbourne. Filter by size, colour, price and type.") + f"""
 <main id="main">
 <section class="page-head wrap">
   <span class="eyebrow">Handmade in Melbourne</span>
@@ -285,7 +285,7 @@ shop = head("Shop the Collection | Dalaa by Aya",
 </section>
 <div class="wrap">
   <div class="toolbar">
-    <div class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><label class="sr-only" for="shop-q">Search products</label><input id="shop-q" type="search" placeholder="Search dresses, tops…" autocomplete="off"></div>
+    <div class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><label class="sr-only" for="shop-q">Search products</label><input id="shop-q" type="search" placeholder="Search abayas, tops…" autocomplete="off"></div>
     <button class="btn btn-ghost filter-toggle" id="filter-open" style="padding:13px 22px">Filter<span id="filter-n"></span></button>
     <div class="tb-right"><span class="result-count" id="shop-count" aria-live="polite"></span>
       <label class="sr-only" for="shop-sort">Sort by</label>
