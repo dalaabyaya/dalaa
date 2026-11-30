@@ -25,7 +25,10 @@
   }
 
   function uniq(a) { return a.filter(function (x, i) { return a.indexOf(x) === i; }); }
-  var allTypes = uniq(P.map(function (p) { return p.type; }));
+  /* "Clothing lines" filter: the store's named lines (settings.js → clothingLines,
+     matched against each product's optional `line`) followed by the product types. */
+  var LINES = (window.DALAA_SETTINGS && window.DALAA_SETTINGS.clothingLines) || [];
+  var allTypes = uniq(LINES.concat(P.map(function (p) { return p.line; }).filter(Boolean), P.map(function (p) { return p.type; })));
   var allSizes = uniq([].concat.apply([], P.map(function (p) { return p.sizes; })));
   var colorMap = {}; P.forEach(function (p) { p.colors.forEach(function (c) { if (!colorMap[c.hex]) colorMap[c.hex] = c.name.replace(/\s*\(placeholder\)/i, ""); }); });
   var swatchMap = {}; P.forEach(function (p) { p.colors.forEach(function (c) { if (c.swatch && !swatchMap[c.hex]) swatchMap[c.hex] = c.swatch; }); });
@@ -53,10 +56,10 @@
 
   function matches(p) {
     if (state.q) {
-      var hay = (p.name + " " + p.type + " " + p.description + " " + p.colors.map(function (c) { return c.name; }).join(" ")).toLowerCase();
+      var hay = (p.name + " " + p.type + " " + (p.line || "") + " " + p.description + " " + p.colors.map(function (c) { return c.name; }).join(" ")).toLowerCase();
       if (state.q.toLowerCase().split(/\s+/).some(function (w) { return hay.indexOf(w) < 0; })) return false;
     }
-    if (state.types.length && state.types.indexOf(p.type) < 0) return false;
+    if (state.types.length && state.types.indexOf(p.type) < 0 && state.types.indexOf(p.line) < 0) return false;
     if (state.colors.length && !p.colors.some(function (c) { return state.colors.indexOf(c.hex) > -1; })) return false;
     if (state.sizes.length && !state.sizes.some(function (s) { return p.colors.some(function (c) { return (c.stock && c.stock[s] > 0); }); })) return false;
     if (state.min !== "" || state.max !== "") {
@@ -109,8 +112,9 @@
     var html = real.length ? '<div class="mag" id="mag" tabindex="0" aria-label="The collection. Use the arrows to turn the page."><div class="mag-stage">' + real.map(spread).join("") + "</div>" +
       (real.length > 1 ? '<div class="mag-nav"><button class="mag-btn" data-mag="prev" aria-label="Previous page">&#8592;</button><span class="mag-count" aria-live="polite"><b>01</b> / ' + String(real.length).padStart(2, "0") + '</span><button class="mag-btn" data-mag="next" aria-label="Turn the page">&#8594;</button></div>' : "") + "</div>" : "";
     if (soon.length) html += '<section class="soon" aria-label="Coming soon"><h2 class="soon-h">Coming <em>soon</em></h2><div class="grid soon-grid">' + soon.map(D.card).join("") + "</div></section>";
+    var lineOnly = state.types.length && state.types.every(function (t) { return LINES.indexOf(t) > -1; });
     $("#shop-grid").innerHTML = list.length ? html :
-      '<div class="empty"><span class="script">Nothing yet, gorgeous</span><p>No pieces match those filters. Try loosening one.</p><button class="btn btn-ghost" data-clear>Clear filters</button></div>';
+      '<div class="empty"><span class="script">Nothing yet, gorgeous</span><p>' + (lineOnly ? esc(state.types.join(" & ")) + ' pieces are coming soon. <a class="link-u" href="philosophy.html#stepping-stone">Read about the line</a></p>' : 'No pieces match those filters. Try loosening one.</p>') + '<button class="btn btn-ghost" data-clear>Clear filters</button></div>';
     initMag();
     $("#shop-count").textContent = list.length + (list.length === 1 ? " piece" : " pieces");
     $("#shop-chips").innerHTML = chipsHTML();

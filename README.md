@@ -1,7 +1,7 @@
 # Dalaa by Aya: storefront
 
 A fast, static, fully responsive store front-end built around your two logos.
-Pages: `index.html` (Home), `shop.html` (Shop), `product.html` (product detail), `story.html` (Our Story), `info.html` (Contact, Shipping & Returns, FAQs).
+Pages: `index.html` (Home), `shop.html` (Shop), `product.html` (product detail), `story.html` (Our Story), `philosophy.html` (Philosophy of Dalaa), `info.html` (Contact, Shipping & Returns, FAQs).
 
 Open `index.html` in a browser to preview. To publish, upload the whole folder to any static host (Netlify, Cloudflare Pages, Vercel, etc.).
 
@@ -12,6 +12,7 @@ Open `index.html` in a browser to preview. To publish, upload the whole folder t
 | Announcement bar text (or turn it off) | `data/settings.js` → `announcement` |
 | Hero / story / campaign photos | drop files in `assets/img/`, then name them in `data/settings.js` → `images` |
 | Products, prices, sizes, colours, stock, product photos | `data/products.js` |
+| Clothing lines (e.g. Stepping Stone) in the shop filter | `data/settings.js` → `clothingLines`, and `line` on a product |
 | Description and Specifications dropdowns, a note under a colour | `data/products.js` → `description`, `specs`, and a colour's `note` |
 | Social links, email, location | `data/settings.js` → `contact` |
 | Shipping, returns, size guide, fabric & care text | `data/settings.js` |

@@ -8,6 +8,7 @@
      id, slug        unique, lowercase, no spaces (slug is used in the link)
      name            product name
      type            e.g. "Dress", "Full-length top", "Skirt"
+     line            optional clothing line, e.g. "Stepping Stone" (see settings.js → clothingLines)
      price           number in AUD, e.g. 129. Leave null while unknown.
      badge           "New", "Bestseller" or ""
      description     a few sentences

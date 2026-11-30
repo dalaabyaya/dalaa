@@ -30,6 +30,10 @@ window.DALAA_SETTINGS = {
     storyPhilosophy: ""
   },
 
+  /* Clothing lines shown first in the shop's "Clothing lines" filter.
+     To put a product in a line, give it  line: "Stepping Stone"  in data/products.js. */
+  clothingLines: ["Stepping Stone"],
+
   /* Links and contact details. Fill these in with your real ones. */
   contact: {
     email: "",                                   // e.g. "hello@yourdomain.com.au"

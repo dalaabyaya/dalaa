@@ -55,7 +55,7 @@ def head(title, desc, extra="", bodyclass=""):
     <a class="brand" href="index.html" aria-label="Dalaa by Aya, home"><img src="assets/img/logo-story-sm.png" alt="Dalaa by Aya" width="{'132' if 'story-dark' in bodyclass else '133'}" height="{'140' if 'story-dark' in bodyclass else '140'}"></a>
     <nav class="nav" id="nav" aria-label="Main">
       <button class="icon-btn nav-close" id="nav-close" aria-label="Close menu">{ICON['close']}</button>
-      <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="story.html">Our Story</a>
+      <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="story.html">Our Story</a><a href="philosophy.html">Philosophy</a>
     </nav>
     <div class="icons">
       <button class="icon-btn" data-open="search" aria-label="Search">{ICON['search']}</button>
@@ -108,7 +108,7 @@ def news_footer():
         <p class="tagline">Modesty at your own accord.</p>
         <p style="font-size:14px;color:rgba(255,248,241,.75)" data-loc>Melbourne, Victoria, Australia</p>
       </div>
-      <div><h4>Explore</h4><ul><li><a href="shop.html">Shop</a></li><li><a href="story.html">Our Story</a></li><li><a href="info.html#contact">Contact</a></li></ul></div>
+      <div><h4>Explore</h4><ul><li><a href="shop.html">Shop</a></li><li><a href="story.html">Our Story</a></li><li><a href="philosophy.html">Philosophy of Dalaa</a></li><li><a href="info.html#contact">Contact</a></li></ul></div>
       <div><h4>Help</h4><ul><li><a href="info.html#shipping">Shipping &amp; Returns</a></li><li><a href="info.html#faqs">FAQs</a></li></ul>
         <div class="social" style="margin-top:22px"><a data-social="instagram" href="#" rel="noopener" target="_blank">Instagram</a></div></div>
       <div><h4>Letters from Dalaa</h4>
@@ -294,7 +294,7 @@ shop = head("Shop the Collection | Dalaa by Aya",
   <div class="shop-layout">
     <aside class="filters" id="filters" aria-label="Filters">
       <div class="filter-close"><h3>Filters</h3><button class="icon-btn" id="filter-close" aria-label="Close filters">{ICON['close']}</button></div>
-      <div class="fgroup"><h3>Product type</h3><div id="f-type"></div></div>
+      <div class="fgroup"><h3>Clothing lines</h3><div id="f-type"></div></div>
       <div class="fgroup"><h3>Size</h3><div class="fopts" id="f-size"></div></div>
       <div class="fgroup"><h3>Colour</h3><div class="fopts" id="f-color"></div></div>
       <div class="fgroup"><h3>Price (AUD)</h3><div class="price-row"><label class="sr-only" for="pmin">Minimum price</label><input id="pmin" type="number" min="0" placeholder="Min"><span>–</span><label class="sr-only" for="pmax">Maximum price</label><input id="pmax" type="number" min="0" placeholder="Max"></div><p class="fnote" id="f-price-note"></p></div>
@@ -417,6 +417,71 @@ story = head("Our Story | Dalaa by Aya",
 """
 write("story.html", story)
 
+# ------------------------------------------------------------------ PHILOSOPHY
+philo = head("Philosophy of Dalaa | Dalaa by Aya",
+             "Modesty isn't all or nothing. Why Dalaa by Aya created the Stepping Stone line: a bridge for anyone wanting to dress more modestly without losing their self-expression.",
+             extra=STORY_EXTRA, bodyclass=' class="story-dark philo-page"') + f"""
+<div class="thread" aria-hidden="true"><i></i></div>
+<div class="spot" aria-hidden="true"></div>
+<main id="main">
+<section class="story-hero">
+  <div class="glow g1" aria-hidden="true"></div>
+  {sparks}
+  {drift("d-hero-a", 0.16, 30, -18, 0.34)}
+  {drift("d-hero-b", -0.12, -24, 16, 0.26)}
+  <div class="wrap">
+    <span class="eyebrow sx">Philosophy</span>
+    <h1 class="sx split" aria-label="Philosophy of Dalaa">{words("Philosophy of")} <em>{words("Dalaa", 2)}</em></h1>
+    <p class="script byline sx" style="--d:4;font-size:44px">with love, Aya</p>
+  </div>
+  <div class="cue" aria-hidden="true"><span>scroll</span><i></i></div>
+</section>
+
+<section class="philo">
+  <span class="ghost" data-speed="-0.14" aria-hidden="true">i</span>
+  <div class="wrap">
+    <p class="philo-lead sx">The all or nothing rhetoric that is heavily prevalent in Islamic discourse. It is especially present in regard to women’s modesty that I’m sure we’re all sick of hearing.</p>
+    <p class="sx">If you spilled some of your tea you’re not gonna throw the mug on the floor and break it. If you slept in and missed fajr, you’re not going to skip the rest of the prayers of the day.</p>
+    <p class="philo-q sx">So why when it comes to dressing modestly, the same mindset pre-established.</p>
+  </div>
+</section>
+
+<section class="pull">
+  {drift("d-pull-a", -0.14, 60, 14, 0.3)}
+  {drift("d-pull-b", 0.18, -50, -12, 0.22)}
+  <div class="wrap"><p class="lit">Remember, Allah likes small consistent actions.</p></div>
+</section>
+
+<section class="philo">
+  <span class="ghost" data-speed="-0.14" aria-hidden="true">ii</span>
+  <div class="wrap">
+    <figure class="hadith sx">
+      <blockquote>“Take up good deeds only as much as you are able, for the best deeds are those done regularly, even if they are few.”</blockquote>
+      <figcaption>Sahih al-Bukhari, book 81, Hadith 54</figcaption>
+    </figure>
+    <p class="philo-q sx">A step in the correct direction is still a step. May Allah guide us all.</p>
+  </div>
+</section>
+
+<section class="sign philo-sign" id="stepping-stone">
+  <div class="glow g2" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="eyebrow sx">The Stepping Stone line</span>
+    <h2 class="lit">This is why I have created a “Stepping Stone” line.</h2>
+    <p class="philo-bridge sx">Think of this line as a bridge for those wanting to dress more modestly but don’t want to sacrifice their self-expression or just don’t know where to start.</p>
+    <span class="script welcome sx" style="--d:1">Dalaa is here to support you wherever you are in your modest journey x</span>
+    <div class="sx" style="--d:2"><a class="btn btn-primary btn-glow" href="shop.html?type=Stepping%20Stone">Shop Stepping Stone</a></div>
+  </div>
+</section>
+{newsletter()}
+</main>
+{news_footer()}
+{chrome_layers()}
+<script src="js/story.js"></script>
+</body></html>
+"""
+write("philosophy.html", philo)
+
 # ------------------------------------------------------------------ INFO
 info = head("Contact, Shipping & FAQs | Dalaa by Aya",
             "Get in touch with Dalaa by Aya, find shipping and returns information, and read answers to common questions.") + f"""
@@ -462,4 +527,4 @@ info = head("Contact, Shipping & FAQs | Dalaa by Aya",
 </body></html>
 """
 write("info.html", info)
-print("built: index, shop, product, story, info")
+print("built: index, shop, product, story, philosophy, info")
