@@ -19,14 +19,14 @@ window.DALAA_SETTINGS = {
   /* Photography slots. Drop your photo into /assets/img/ and put the
      file name here (e.g. "assets/img/hero.jpg"). Empty = tasteful placeholder. */
   images: {
-    hero: "assets/img/fabric-rolls.jpg", // swap for your campaign photo when you have one
+    hero: "assets/img/cutting-table.jpg",
     energyA: "assets/img/lake-dusk.jpg",
     energyB: "",
     storyPreview: "assets/img/story-sisters.jpg",
     storyOpening: "",
     storyStruggle: "assets/img/story-sisters.jpg",
     storyFrustration: "assets/img/story-golden-hour.jpg",
-    storyHands: "",
+    storyHands: "assets/img/fabric-rolls.jpg",
     storyPhilosophy: ""
   },
 

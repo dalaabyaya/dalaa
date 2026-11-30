@@ -204,7 +204,7 @@ home = head("Dalaa by Aya | Handmade modest fashion, Melbourne",
         <div class="ctas sx" style="--d:4"><a class="btn btn-primary" href="shop.html">Shop the collection</a><a class="link-u" href="story.html">Get to know Dalaa</a></div>
       </div>
       <div class="hv-par" data-speed="-0.05"><div class="hero-visual sx" style="--d:2">
-        {ph("hero", "Campaign photo goes here", "hero-photo", "Rolls of satin fabric on a shelf")}
+        {ph("hero", "Campaign photo goes here", "hero-photo", "Denim pieces chalk-marked on the cutting table beside hand-drafted patterns")}
       </div></div>
       <ul class="mh-lines sx" style="--d:3" aria-label="Inside this issue">
         <li><small>Inside</small></li>
@@ -385,7 +385,7 @@ story = head("Our Story | Dalaa by Aya",
   <span class="ghost" data-speed="-0.14" aria-hidden="true">iii</span>
   <div class="glow g3" aria-hidden="true"></div>
   <div class="wrap">
-    <div class="vis sx">{ph("storyHands", "Your photo goes here", "arch t-fuchsia", "Aya sewing")}</div>
+    <div class="vis sx">{ph("storyHands", "Your photo goes here", "arch t-fuchsia", "Rolls of satin fabric on a shelf")}</div>
     <div><span class="num sx">iii. Taking matters into my own hands</span><h2 class="sx split">{words("So I made what I wanted.")}</h2>
       <p class="sx" style="--d:2">Years later, I stopped waiting for someone else to design it. I took matters into my own hands and created the clothes I wanted to wear myself.</p>
       <p class="sx" style="--d:3">I'm sure this isn't an issue I alone face, and it's something I feel obligated to share with you all.</p></div>
