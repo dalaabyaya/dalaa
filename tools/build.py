@@ -448,8 +448,6 @@ philo = head("Philosophy of Dalaa | Dalaa by Aya",
 </section>
 
 <section class="pull">
-  {drift("d-pull-a", -0.14, 60, 14, 0.3)}
-  {drift("d-pull-b", 0.18, -50, -12, 0.22)}
   <div class="wrap"><p class="lit">Remember, Allah likes small consistent actions.</p></div>
 </section>
 
