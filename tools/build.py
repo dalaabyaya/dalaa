@@ -225,20 +225,6 @@ home = head("Dalaa by Aya | Handmade modest fashion, Melbourne",
   </div>
 </section>
 
-<section class="s energy" aria-labelledby="en-h">
-  <div class="wrap">
-    <div class="center sx" style="margin-bottom:48px"><span class="eyebrow">A little Dalaa energy</span><h2 id="en-h" class="sr-only">A little Dalaa energy</h2></div>
-    <div class="bento sx">
-      <div class="tile t1"><img class="kiss-d" src="assets/img/kiss.png" alt=""><h3><em>A little extra</em>never hurt.</h3></div>
-      <div class="tile t2"><span class="script">Dalaa</span><h3>Covered, confident &amp; a little spoiled.</h3></div>
-      <div class="tile t3">{ph("energyA", "Photo", "", "")}</div>
-      <div class="tile t4">{ph("energyB", "Photo", "t-fuchsia", "")}</div>
-      <div class="tile t5"><span class="script">always</span><h3>Special clothing for a special soul.</h3></div>
-      <div class="tile t6"><h3>Pretty things for girls with personality.</h3><img class="kiss-s" src="assets/img/kiss.png" alt=""></div>
-    </div>
-  </div>
-</section>
-
 <section class="s story-prev" aria-labelledby="sp-h">
   <div class="wrap">
     <div class="vis sx">{ph("storyPreview", "Your photo goes here", "arch", "Denim pieces chalk-marked on the cutting table beside hand-drafted patterns")}<img class="logo-b" src="assets/img/logo-arabic-dark.png" alt="Dalaa in Arabic calligraphy, دلع" loading="lazy"></div>
