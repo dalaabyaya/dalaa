@@ -625,3 +625,9 @@ html.cut-wait::after{content:"";position:fixed;inset:0;z-index:9998;background:#
 :root body .chapter .num{font-family:var(--script);font-style:normal;font-size:30px}
 :root body .ghost{font-family:var(--script);font-style:normal}
 .chapter.no-vis .wrap{grid-template-columns:1fr;max-width:760px}
+/* Meet Dalaa photo: rectangle, edge to edge on phones */
+.story-prev .vis .rect{aspect-ratio:4/5;border-radius:6px;border:1.5px solid var(--magenta);overflow:hidden}
+@media (max-width:860px){.story-prev .vis{max-width:none;width:100vw;margin-inline:calc(50% - 50vw)}
+.story-prev .vis .rect{border-radius:0;border-left:0;border-right:0}
+.story-prev .vis .logo-b{right:14px}}
+.story-prev{overflow-x:clip}

@@ -226,7 +226,7 @@ home = head("Dalaa by Aya | Handmade modest fashion, Melbourne",
 
 <section class="s story-prev" aria-labelledby="sp-h">
   <div class="wrap">
-    <div class="vis sx">{ph("storyPreview", "Your photo goes here", "arch", "Denim pieces chalk-marked on the cutting table beside hand-drafted patterns")}<img class="logo-b" src="assets/img/logo-arabic-dark.png" alt="Dalaa in Arabic calligraphy, دلع" loading="lazy"></div>
+    <div class="vis sx">{ph("storyPreview", "Your photo goes here", "rect", "Denim pieces chalk-marked on the cutting table beside hand-drafted patterns")}<img class="logo-b" src="assets/img/logo-arabic-dark.png" alt="Dalaa in Arabic calligraphy, دلع" loading="lazy"></div>
     <div class="sx">
       <span class="eyebrow">Our story</span>
       <h2 id="sp-h" class="sx split" aria-label="It started with a wardrobe problem.">{words("It started with a")} <em>{words("wardrobe", 4)}</em> {words("problem.", 5)}</h2>
