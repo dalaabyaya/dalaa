@@ -88,7 +88,7 @@
 .mh-mast svg{display:block;width:min(100%,820px);margin:0 auto;height:auto;overflow:visible;fill:url(#mhg);font-family:"Bodoni Moda","Playfair Display","Didot",var(--serif);font-weight:400;font-size:34px;filter:drop-shadow(0 0 26px rgba(255,79,176,.5))}
 .mh-by{position:absolute;right:max(5%,calc(50% - 400px));bottom:-1%;font-family:var(--script);font-size:clamp(26px,4.4vw,64px);line-height:1;color:#E4CDF5;transform:rotate(-5deg);text-shadow:0 0 22px rgba(201,166,228,.55)}
 .mh-rule{height:1px;margin:6px 0 0;background:linear-gradient(90deg,transparent,rgba(201,166,228,.7),transparent)}
-.mh-grid{display:grid;grid-template-columns:minmax(220px,.8fr) minmax(320px,1.9fr) minmax(180px,.65fr);gap:clamp(24px,3.5vw,56px);align-items:start;padding-top:0}
+.mh-grid{display:grid;grid-template-columns:minmax(220px,.8fr) minmax(320px,1.9fr);gap:clamp(24px,3.5vw,56px);align-items:start;padding-top:0}
 .mh-copy,.mh-lines{align-self:center}
 .mh-kicker{display:block;font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--glow);margin-bottom:18px}
 .mag-hero h1{font-size:clamp(34px,4vw,58px);line-height:1.05;margin:0 0 30px;font-weight:400}

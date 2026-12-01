@@ -195,19 +195,12 @@ home = head("Dalaa by Aya | Handmade modest fashion, Melbourne",
     <div class="mh-rule sx" style="--d:1"></div>
     <div class="mh-grid">
       <div class="mh-copy">
-        <span class="mh-kicker sx" style="--d:2">The Collection</span>
         <h1 class="sx split" aria-label="Modesty at your own accord.">{words("Modesty at your own")} <em>{words("accord.", 4)}</em></h1>
-        <div class="ctas sx" style="--d:4"><a class="btn btn-primary" href="shop.html">Shop the collection</a><a class="link-u" href="story.html">Get to know Dalaa</a></div>
+        <div class="ctas sx" style="--d:4"><a class="btn btn-primary" href="shop.html">Shop the collection</a></div>
       </div>
       <div class="hv-par" data-speed="-0.05"><div class="hero-visual sx" style="--d:2">
         {ph("hero", "Campaign photo goes here", "hero-photo", "Denim pieces chalk-marked on the cutting table beside hand-drafted patterns")}
       </div></div>
-      <ul class="mh-lines sx" style="--d:3" aria-label="Inside this issue">
-        <li><small>Inside</small></li>
-        <li><a href="shop.html"><b>Obsidian Sparkle</b><span>Full-length, sequin lace</span></a></li>
-        <li><a href="shop.html"><b>The denim tie top</b><span>Asymmetrical, hand-tied</span></a></li>
-        <li><a href="story.html"><b>Our Story</b><span>Why Dalaa exists</span></a></li>
-      </ul>
     </div>
   </div>
 </section>
