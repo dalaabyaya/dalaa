@@ -16,7 +16,7 @@
   --black:#1C1517;
   --muted:#6E5A55;
   --line:rgba(43,22,18,.14);
-  --serif:"Cormorant Garamond","Cormorant",Georgia,"Times New Roman",serif;
+  --serif:"Playfair Display",Georgia,"Times New Roman",serif;
   --sans:"Jost","Helvetica Neue",Arial,sans-serif;
   --script:"Birthstone","Snell Roundhand","Brush Script MT",cursive;
   --arabic:"Amiri","Traditional Arabic",serif;
@@ -530,7 +530,7 @@ html.cut-wait::after{content:"";position:fixed;inset:0;z-index:9998;background:#
 .leaf-front:before{background:linear-gradient(180deg,rgba(10,8,8,.38),rgba(10,8,8,0) 24%,rgba(10,8,8,0) 58%,rgba(10,8,8,.55))}
 .leaf-front .cv-frame,.cv-frame{position:absolute;inset:9px;border:1px solid rgba(255,255,255,.35);z-index:2;pointer-events:none}
 .cv-top{top:20px;text-shadow:none}
-.cv-mast{font-family:"Playfair Display","Bodoni Moda","Didot",var(--serif);font-weight:400;font-size:clamp(17px,1.9vw,27px);letter-spacing:.38em;margin-left:.38em;color:#fff}
+.cv-mast{font-family:"Bodoni Moda","Playfair Display","Didot",var(--serif);font-weight:400;font-size:clamp(17px,1.9vw,27px);letter-spacing:.38em;margin-left:.38em;color:#fff}
 .cv-by{font-family:var(--serif);font-style:italic;font-size:clamp(11px,1vw,14px);letter-spacing:.06em;color:#E6CFC8;margin:3px 0 0 0;transform:none;text-shadow:none}
 .cv-no{left:22px;bottom:20px;font-size:8.5px;letter-spacing:.32em;text-shadow:none;opacity:.9}
 .cv-type{right:22px;bottom:18px;font-size:13px;text-shadow:none}
@@ -615,3 +615,12 @@ html.cut-wait::after{content:"";position:fixed;inset:0;z-index:9998;background:#
 .leaf-front:before{background:linear-gradient(180deg,rgba(8,6,6,.5),rgba(8,6,6,0) 30%,rgba(8,6,6,0) 48%,rgba(8,6,6,.7))}
 .cv-frame{display:none}
 .card.is-ph .cv-lines b{font-style:italic}
+
+/* ---- Cursive = Birthstone: heading accents and short decorative lines ---- */
+:root body :is(h1,h2,h3) em{font-family:var(--script);font-style:normal;font-weight:400;font-size:1.3em;letter-spacing:0;line-height:.85}
+:root body .ticker span{font-family:var(--script);font-style:normal;font-size:34px}
+:root body .intro .closing{font-family:var(--script);font-style:normal;font-size:42px}
+:root body .footer .tagline{font-family:var(--script);font-style:normal;font-size:36px}
+:root body .pull p{font-family:var(--script);font-style:normal;font-size:clamp(50px,8vw,112px)}
+:root body .chapter .num{font-family:var(--script);font-style:normal;font-size:30px}
+:root body .ghost{font-family:var(--script);font-style:normal}
