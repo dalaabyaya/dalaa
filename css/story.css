@@ -224,3 +224,15 @@
 .philo-sign .welcome{display:block;font-size:clamp(30px,3.6vw,48px);max-width:22ch;margin:0 auto 40px;line-height:1.15}
 /* Here, text waits for the scroll: no timed reveal of things far down the page. */
 .philo-page.story-ready .sx:not(.is-in),.story-ready .philo-page .sx:not(.is-in){animation:none}
+
+/* ---- Philosophy page: one consistent type system ----
+   Playfair Display (upright) = every statement, quote and heading
+   Jost = body text and small labels
+   Birthstone = only the signature touches ("Dalaa" in the title, "with love, Aya") */
+:root body.philo-page .philo .philo-q,
+:root body.philo-page .pull p,
+:root body.philo-page .philo-sign .welcome,
+:root body.philo-page .hadith blockquote{font-family:var(--serif);font-style:normal;font-weight:400}
+:root body.philo-page .pull p{font-size:clamp(34px,5vw,68px);line-height:1.15;max-width:18ch}
+:root body.philo-page .philo-sign .welcome{font-size:clamp(24px,2.6vw,34px);line-height:1.3;max-width:28ch;color:var(--glow)}
+:root body.philo-page .ghost{font-family:var(--serif);font-style:normal}
