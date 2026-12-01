@@ -624,3 +624,4 @@ html.cut-wait::after{content:"";position:fixed;inset:0;z-index:9998;background:#
 :root body .pull p{font-family:var(--script);font-style:normal;font-size:clamp(50px,8vw,112px)}
 :root body .chapter .num{font-family:var(--script);font-style:normal;font-size:30px}
 :root body .ghost{font-family:var(--script);font-style:normal}
+.chapter.no-vis .wrap{grid-template-columns:1fr;max-width:760px}

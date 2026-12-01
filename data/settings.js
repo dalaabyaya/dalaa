@@ -24,7 +24,7 @@ window.DALAA_SETTINGS = {
     energyB: "",
     storyPreview: "assets/img/cutting-table.jpg",
     storyOpening: "",
-    storyStruggle: "assets/img/story-sisters.jpg",
+    storyStruggle: "",   // photo taken out for now (Our Story, chapter i)
     storyFrustration: "assets/img/story-golden-hour.jpg",
     storyHands: "assets/img/fabric-rolls.jpg",
     storyPhilosophy: ""
