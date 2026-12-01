@@ -19,7 +19,7 @@
   --serif:"Cormorant Garamond","Cormorant",Georgia,"Times New Roman",serif;
   --sans:"Jost","Helvetica Neue",Arial,sans-serif;
   --script:"Birthstone","Snell Roundhand","Brush Script MT",cursive;
-  --arabic:"Aref Ruqaa","Amiri",serif;
+  --arabic:"Amiri","Traditional Arabic",serif;
   --radius:18px;
   --ease:cubic-bezier(.2,.7,.2,1);
   --maxw:1240px;
@@ -39,7 +39,7 @@ p{margin:0 0 1em}
 .wrap{width:min(var(--maxw),100% - 48px);margin-inline:auto}
 .script{font-family:var(--script);font-weight:400;color:var(--magenta);letter-spacing:0;line-height:1}
 .eyebrow{font-size:12px;letter-spacing:.28em;text-transform:uppercase;font-weight:500;color:var(--fuchsia)}
-.arabic{font-family:var(--arabic)}
+.arabic{font-family:var(--arabic);font-weight:700}
 .tbc{background:var(--baby);color:var(--magenta);padding:1px 8px;border-radius:20px;font-size:.8em;letter-spacing:.06em;white-space:nowrap}
 
 /* ---------- Buttons ---------- */

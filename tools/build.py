@@ -10,7 +10,7 @@ import hashlib
 
 SITE = "https://dalaabyaya.com/"  # live domain (also in CNAME)
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FONTS = ("https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Birthstone&family=Bodoni+Moda:ital,wght@0,400;0,600;1,400&"
+FONTS = ("https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Birthstone&family=Bodoni+Moda:ital,wght@0,400;0,600;1,400&"
          "family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500&display=swap")
 
 ICON = {
