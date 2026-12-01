@@ -159,7 +159,7 @@
       '<span class="media-alt">' + imgOrPh(p, c, 1, "alt") + "</span>" +
       '<span class="leaf"><span class="leaf-front"><span class="media-main">' + imgOrPh(p, c, 0, "main") + "</span>" +
       '<svg class="cv-mast" viewBox="0 0 100 27" aria-hidden="true"><text x="50" y="23" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">DALAA</text></svg>' +
-      '<span class="cv-by">by aya</span>' +
+      '<span class="cv-by">by Aya</span>' +
       '<span class="cv-date"><span>Melbourne · Issue ' + no + '</span><span>' + (p.badge ? esc(p.badge) : "The Edit") + "</span></span>" +
       '<span class="cv-lines"><small>' + esc(p.type) + "</small><b>" + (p.placeholder ? "Coming soon" : esc(p.name)) + "</b>" +
       (p.price ? "<i>$" + Math.round(p.price) + "</i>" : "") + "</span>" +

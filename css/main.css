@@ -603,7 +603,7 @@ html.cut-wait::after{content:"";position:fixed;inset:0;z-index:9998;background:#
 .cm .tag.ph-flag{display:none}
 .cv-mast{position:absolute;z-index:2;left:1cqw;right:1cqw;top:6.5cqw;width:98cqw;height:auto;overflow:visible;fill:#fff;
   font-family:"Bodoni Moda","Playfair Display","Didot","Bodoni 72",var(--serif);font-weight:400;filter:drop-shadow(0 1px 14px rgba(0,0,0,.35))}
-.cv-by{position:absolute;z-index:2;right:7cqw;top:30cqw;font-family:var(--script);font-size:9.5cqw;line-height:1;color:#FF7EC8;transform:rotate(-5deg);text-shadow:0 1px 10px rgba(0,0,0,.55)}
+.cv-by{position:absolute;z-index:2;right:7cqw;top:30cqw;font-family:var(--script);font-style:normal;font-weight:400;letter-spacing:0;margin:0;font-size:9.5cqw;line-height:1;color:#FF7EC8;transform:rotate(-5deg);text-shadow:0 1px 10px rgba(0,0,0,.55)}
 .cv-date{position:absolute;z-index:2;left:6cqw;right:6cqw;top:3.4cqw;display:flex;justify-content:space-between;font-size:2.5cqw;letter-spacing:.22em;text-transform:uppercase;color:#fff;opacity:.92}
 .cv-lines{position:absolute;z-index:2;left:6cqw;bottom:14cqw;width:72%;color:#fff;display:block;line-height:1}
 .cv-lines small{display:block;font-size:3cqw;letter-spacing:.26em;text-transform:uppercase;margin-bottom:2.4cqw;opacity:.95}
