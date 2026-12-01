@@ -214,7 +214,6 @@ home = head("Dalaa by Aya | Handmade modest fashion, Melbourne",
     <span class="eyebrow">Meet Dalaa · <span class="arabic" style="font-size:18px;letter-spacing:0">دلع</span></span>
     <h2 style="margin-top:20px" class="sx split" aria-label="Not your usual modest wardrobe.">{words("Not your usual")} <em>{words("modest", 3)}</em> {words("wardrobe.", 4)}</h2>
     <p>We believe modesty should never come at the expense of self-expression. Dalaa was created for the girls who want more character and individuality in their wardrobe.</p>
-    <p class="closing lit">Modesty is a journey, let DALAA be a part of yours x</p>
   </div>
 </section>
 
