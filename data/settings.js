@@ -19,10 +19,10 @@ window.DALAA_SETTINGS = {
   /* Photography slots. Drop your photo into /assets/img/ and put the
      file name here (e.g. "assets/img/hero.jpg"). Empty = tasteful placeholder. */
   images: {
-    hero: "assets/img/cutting-table.jpg",
+    hero: "assets/img/sewing-machine.jpg",
     energyA: "assets/img/lake-dusk.jpg",
     energyB: "",
-    storyPreview: "assets/img/story-sisters.jpg",
+    storyPreview: "assets/img/cutting-table.jpg",
     storyOpening: "",
     storyStruggle: "assets/img/story-sisters.jpg",
     storyFrustration: "assets/img/story-golden-hour.jpg",

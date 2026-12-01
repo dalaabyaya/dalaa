@@ -199,7 +199,7 @@ home = head("Dalaa by Aya | Handmade modest fashion, Melbourne",
         <div class="ctas sx" style="--d:4"><a class="btn btn-primary" href="shop.html">Shop the collection</a></div>
       </div>
       <div class="hv-par" data-speed="-0.05"><div class="hero-visual sx" style="--d:2">
-        {ph("hero", "Campaign photo goes here", "hero-photo", "Denim pieces chalk-marked on the cutting table beside hand-drafted patterns")}
+        {ph("hero", "Campaign photo goes here", "hero-photo", "A sewing machine lit up at night, with dark denim draped beside it")}
       </div></div>
     </div>
   </div>
@@ -241,7 +241,7 @@ home = head("Dalaa by Aya | Handmade modest fashion, Melbourne",
 
 <section class="s story-prev" aria-labelledby="sp-h">
   <div class="wrap">
-    <div class="vis sx">{ph("storyPreview", "Your photo goes here", "arch", "Aya, founder of Dalaa")}<img class="logo-b" src="assets/img/logo-arabic-dark.png" alt="Dalaa in Arabic calligraphy, دلع" loading="lazy"></div>
+    <div class="vis sx">{ph("storyPreview", "Your photo goes here", "arch", "Denim pieces chalk-marked on the cutting table beside hand-drafted patterns")}<img class="logo-b" src="assets/img/logo-arabic-dark.png" alt="Dalaa in Arabic calligraphy, دلع" loading="lazy"></div>
     <div class="sx">
       <span class="eyebrow">Our story</span>
       <h2 id="sp-h" class="sx split" aria-label="It started with a wardrobe problem.">{words("It started with a")} <em>{words("wardrobe", 4)}</em> {words("problem.", 5)}</h2>
