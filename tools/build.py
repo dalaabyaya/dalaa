@@ -130,7 +130,7 @@ def newsletter():
   <img class="kiss-l" src="assets/img/kiss.png" alt="" loading="lazy"><img class="kiss-r" src="assets/img/kiss.png" alt="" loading="lazy">
   <div class="wrap rv">
     <span class="script" style="font-size:48px;display:block">xo</span>
-    <h2 id="news-h">Letters from Dalaa, gorgeous ♡</h2>
+    <h2 id="news-h" class="mast-type">Letters from Dalaa, gorgeous ♡</h2>
     <p>Be the first to know about new drops, exclusive releases and a little Dalaa magic.</p>
     <div><form class="nform" data-newsletter novalidate><label class="sr-only" for="nl-email">Email address</label><input id="nl-email" type="email" name="email" placeholder="Your email address" autocomplete="email"><button class="btn btn-primary" type="submit">Subscribe</button></form>
     <p class="form-msg" role="status" aria-live="polite"></p></div>
@@ -238,7 +238,7 @@ home = head("Dalaa by Aya | Handmade modest fashion, Melbourne",
 <section class="sign-home" aria-labelledby="sh-h">
   <div class="wrap">
     <span class="logo-sign sx"><img src="assets/img/logo-story.png" alt="Dalaa by Aya" width="870" height="916" loading="lazy"></span>
-    <h2 id="sh-h" class="sx" style="--d:1">Welcome to Dalaa, gorgeous.</h2>
+    <h2 id="sh-h" class="sx mast-type" style="--d:1">Welcome to Dalaa, gorgeous.</h2>
     <p class="sx" style="--d:2">Modest, but never ordinary.</p>
     <a class="btn btn-primary btn-glow sx" style="--d:3" href="shop.html">Shop the collection</a>
   </div>
@@ -381,7 +381,7 @@ story = head("Our Story | Dalaa by Aya",
   <div class="wrap">
     <span class="logo-ar sx"><img src="assets/img/logo-arabic-dark.png" alt="دلع, Dalaa by Aya, in Arabic calligraphy" width="800" height="920" loading="lazy"></span>
     <h2 class="lit">Because modesty was never meant to mean compromising on who you are.</h2>
-    <span class="script welcome sx" style="--d:1">Welcome to Dalaa, gorgeous.</span>
+    <span class="welcome mast-type sx" style="--d:1">Welcome to Dalaa, gorgeous.</span>
     <div class="sx" style="--d:2"><a class="btn btn-primary btn-glow" href="shop.html">Shop the collection</a></div>
   </div>
 </section>
