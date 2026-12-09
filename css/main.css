@@ -644,3 +644,6 @@ html.cut-wait::after{content:"";position:fixed;inset:0;z-index:9998;background:#
   font-family:"Jost",var(--sans,system-ui),sans-serif;font-weight:500;text-transform:uppercase;letter-spacing:.32em;
   font-size:clamp(10px,5.2cqw,26px);text-shadow:0 0 12px rgba(255,136,213,.55)}
 .thumb .soon-veil{display:none}
+
+/* chapter with text only (no photo) */
+.chapter.solo .wrap{grid-template-columns:minmax(0,760px);justify-content:center}

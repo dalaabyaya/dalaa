@@ -131,7 +131,7 @@ def newsletter():
   <img class="kiss-l" src="assets/img/kiss.png" alt="" loading="lazy"><img class="kiss-r" src="assets/img/kiss.png" alt="" loading="lazy">
   <div class="wrap rv">
     <span class="script" style="font-size:48px;display:block">xo</span>
-    <h2 id="news-h" class="mast-type">Letters from Dalaa, gorgeous ♡</h2>
+    <h2 id="news-h" class="mast-type">Letters from Dalaa ♡</h2>
     <p>Be the first to know about new drops, exclusive releases and a little Dalaa magic.</p>
     <div><form class="nform" data-newsletter novalidate><label class="sr-only" for="nl-email">Email address</label><input id="nl-email" type="email" name="email" placeholder="Your email address" autocomplete="email"><button class="btn btn-primary" type="submit">Subscribe</button></form>
     <p class="form-msg" role="status" aria-live="polite"></p></div>
@@ -366,11 +366,10 @@ story = head("Our Story | Dalaa by Aya",
   </div>
 </section>
 
-<section class="chapter alt philosophy flip">
+<section class="chapter alt philosophy flip solo">
   <span class="ghost" data-speed="-0.14" aria-hidden="true">iv</span>
   {drift("d-ch4", -0.18, -40, -14, 0.2)}
   <div class="wrap">
-    <div class="vis sx">{ph("storyPhilosophy", "Your photo goes here", "t-hot", "A Dalaa piece")}</div>
     <div><span class="num sx">iv. The Dalaa philosophy</span><h2 class="sx split">{words("Modesty, on your own terms.")}</h2>
       <p class="sx" style="--d:2"><span class="arabic" style="font-size:1.2em">دلع</span> (Dalaa) is the feeling of being adored, pampered, a little spoiled and a little extra, in the best way. That's how I want you to feel in what you wear.</p>
       <p class="sx" style="--d:3">Every piece is designed with intention, individuality and an appreciation for the details. Because modesty should never mean compromising on personal style.</p></div>
