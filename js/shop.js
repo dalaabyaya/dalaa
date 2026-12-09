@@ -45,6 +45,13 @@
       return '<button class="sw" style="--c:' + esc(swatchMap[h] || h) + ';width:30px;height:30px" data-f="colors" data-v="' + esc(h) + '" aria-pressed="false" aria-label="' + esc(colorMap[h]) + '" title="' + esc(colorMap[h]) + '"></button>';
     }).join("");
     $("#f-price-note").textContent = anyPrice ? "" : "Prices will appear here once your collection is added.";
+    if (D.soon) {
+      // Prices are hidden before launch: no price filter or price sorting.
+      var pg = $("#pmin").closest(".fgroup"); if (pg) pg.hidden = true;
+      $$('#shop-sort option[value="low"], #shop-sort option[value="high"]').forEach(function (o) { o.remove(); });
+      state.min = state.max = "";
+      if (state.sort === "low" || state.sort === "high") state.sort = "featured";
+    }
   }
 
   function syncControls() {

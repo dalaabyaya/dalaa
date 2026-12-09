@@ -18,7 +18,11 @@
   D.esc = esc; D.$ = $; D.$$ = $$;
 
   function money(n) { return "$" + Number(n).toFixed(2).replace(/\.00$/, ".00"); }
+  var SOON = !!(S.comingSoon && S.comingSoon.enabled);
+  var SOON_LABEL = (S.comingSoon && S.comingSoon.label) || "Available soon";
+  D.soon = SOON; D.soonLabel = SOON_LABEL;
   function priceHTML(p) {
+    if (SOON) return "";
     if (p.price == null) return '<span class="price tbd">Price TBC</span>';
     return '<span class="price">' + money(p.price) + '<span class="cur">AUD</span></span>';
   }
@@ -37,7 +41,15 @@
   function ph(hex, label, cls, pct) {
     return '<div class="ph ' + (cls || "") + '" style="' + tint(hex || "#F7C6DA", pct) + '"><img class="ph-kiss" src="assets/img/kiss.png" alt=""><span class="ph-label">' + esc(label || "Your photo here") + "</span></div>";
   }
+  function veil() { return '<span class="soon-veil" aria-hidden="true"><span>' + esc(SOON_LABEL) + "</span></span>"; }
   function imgOrPh(p, color, i, cls, alt) {
+    if (SOON) return veiled(p, color, i, cls, alt) + veil();
+    return plainImgOrPh(p, color, i, cls, alt);
+  }
+  function veiled(p, color, i, cls, alt) {
+    return plainImgOrPh(p, color, i, (cls || "") + " is-veiled", alt);
+  }
+  function plainImgOrPh(p, color, i, cls, alt) {
     var src = color.images && color.images[i];
     if (src) return '<img class="photo ' + (cls || "") + '" src="' + esc(src) + '" alt="' + esc(alt || p.name) + '" loading="lazy">';
     return ph(color.hex, i === 0 ? "Product photo to come" : "Photo " + (i + 1) + " to come", cls, i === 0 ? 38 : 58);
@@ -123,14 +135,14 @@
     body.innerHTML = cart.map(function (l, i) {
       var p = byId(l.id), c = byColor(p, l.color);
       if (p.price == null) unknown = true; else sum += p.price * l.qty;
-      var media = (c.images && c.images[0]) ? '<img src="' + esc(c.images[0]) + '" alt="' + esc(p.name) + '">' : ph(c.hex, "", "");
+      var media = (!SOON && c.images && c.images[0]) ? '<img src="' + esc(c.images[0]) + '" alt="' + esc(p.name) + '">' : ph(c.hex, "", "");
       return '<div class="line" data-i="' + i + '">' + media +
         '<div><h3><a href="product.html?p=' + esc(p.slug) + '">' + esc(p.name) + '</a></h3>' +
-        '<div class="vars">' + esc(c.name) + " · Size " + esc(l.size) + " · " + (p.price == null ? "Price TBC" : money(p.price)) + '</div>' +
+        '<div class="vars">' + esc(c.name) + " · Size " + esc(l.size) + (SOON ? "" : " · " + (p.price == null ? "Price TBC" : money(p.price))) + '</div>' +
         '<div class="ctl"><div class="qty" role="group" aria-label="Quantity"><button data-act="dec" aria-label="Decrease quantity">−</button><output>' + l.qty + '</output><button data-act="inc" aria-label="Increase quantity">+</button></div>' +
         '<button class="rm" data-act="rm">Remove</button></div></div></div>';
     }).join("");
-    $("#cart-sub").textContent = unknown ? "TBC" : money(sum) + " AUD";
+    $("#cart-sub").textContent = SOON ? SOON_LABEL : unknown ? "TBC" : money(sum) + " AUD";
     $("#cart-note").textContent = (S.shipping && S.shipping.cartNote) || "";
     var off = !S.checkout || S.checkout.mode !== "shopify" || !S.checkout.shopifyCheckoutUrl;
     $("#cart-notice").hidden = !off;
@@ -162,7 +174,7 @@
       '<span class="cv-by">by Aya</span>' +
       '<span class="cv-date"><span>Melbourne · Issue ' + no + '</span><span>' + (p.badge ? esc(p.badge) : "The Edit") + "</span></span>" +
       '<span class="cv-lines"><small>' + esc(p.type) + "</small><b>" + (p.placeholder ? "Coming soon" : esc(p.name)) + "</b>" +
-      (p.price ? "<i>$" + Math.round(p.price) + "</i>" : "") + "</span>" +
+      (p.price && !SOON ? "<i>$" + Math.round(p.price) + "</i>" : "") + "</span>" +
       '<span class="cv-code" aria-hidden="true"><span></span><em>DALAA ' + no + "</em></span></span>" +
       '<span class="leaf-back"></span></span></a>' +
       '<div class="quick">' + (sold ? '<button class="quick-btn" disabled>Sold out</button>' : '<button class="quick-btn" data-act="qa">Quick add</button>') + "</div></div>" +
@@ -259,7 +271,7 @@
       var hits = P.filter(function (p) { return (p.name + " " + p.type + " " + p.colors.map(function (c) { return c.name; }).join(" ")).toLowerCase().indexOf(q) > -1; }).slice(0, 8);
       out.innerHTML = hits.length ? hits.map(function (p) {
         var c = p.colors[firstAvailableColor(p)];
-        return '<a href="product.html?p=' + esc(p.slug) + '">' + ((c.images && c.images[0]) ? '<img src="' + esc(c.images[0]) + '" alt="">' : ph(c.hex, "")) + "<span>" + esc(p.name) + "</span>" + priceHTML(p) + "</a>";
+        return '<a href="product.html?p=' + esc(p.slug) + '">' + ((!SOON && c.images && c.images[0]) ? '<img src="' + esc(c.images[0]) + '" alt="">' : ph(c.hex, "")) + "<span>" + esc(p.name) + "</span>" + priceHTML(p) + "</a>";
       }).join("") : '<p style="grid-column:1/-1">Nothing matches that yet, gorgeous. Try "abaya" or "top".</p>';
     }
     inp.addEventListener("input", run);

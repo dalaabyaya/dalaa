@@ -41,6 +41,14 @@ window.DALAA_SETTINGS = {
     location: "Melbourne, Victoria, Australia"
   },
 
+  /* Pre-launch veil. While enabled is true, prices are hidden everywhere
+     and product photos are blurred with a diagonal "Available soon" band.
+     Set enabled to false to show prices and photos again. */
+  comingSoon: {
+    enabled: true,
+    label: "Available soon"
+  },
+
   /* Newsletter signups go to Klaviyo: companyId is the public site key,
      listId is the "Email List" in Klaviyo. Clear listId to switch off. */
   klaviyo: {

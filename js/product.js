@@ -21,7 +21,7 @@
     var cl = $('link[rel="canonical"]'); if (cl) cl.href = pageURL;
     var ou = $('meta[property="og:url"]'); if (ou) ou.content = pageURL;
     var ld = { "@context": "https://schema.org", "@type": "Product", name: p.name, description: p.description, brand: { "@type": "Brand", name: "Dalaa by Aya" } };
-    if (p.price != null) ld.offers = { "@type": "Offer", priceCurrency: "AUD", price: p.price, availability: D.totalStock(p) > 0 ? "https://schema.org/InStock" : "https://schema.org/OutOfStock" };
+    if (p.price != null && !D.soon) ld.offers = { "@type": "Offer", priceCurrency: "AUD", price: p.price, availability: D.totalStock(p) > 0 ? "https://schema.org/InStock" : "https://schema.org/OutOfStock" };
     var s = document.createElement("script"); s.type = "application/ld+json"; s.textContent = JSON.stringify(ld); document.head.appendChild(s);
 
     $("#crumb-name").textContent = p.name;
@@ -42,7 +42,7 @@
         '<div class="pdp-info">' +
         (p.badge ? '<span class="eyebrow">' + esc(p.badge) + "</span>" : '<span class="eyebrow">' + esc(p.type) + "</span>") +
         "<h1>" + esc(p.name) + "</h1>" +
-        '<div class="pdp-price' + (p.price == null ? " tbd" : "") + '">' + (p.price == null ? "Price TBC" : D.money(p.price) + ' <span class="cur">AUD</span>') + "</div>" +
+        (D.soon ? '<div class="pdp-price tbd">' + esc(D.soonLabel) + "</div>" : '<div class="pdp-price' + (p.price == null ? " tbd" : "") + '">' + (p.price == null ? "Price TBC" : D.money(p.price) + ' <span class="cur">AUD</span>') + "</div>") +
         (p.placeholder ? '<p class="notice">This is a placeholder product so you can see how the store works. Real pieces, prices and photos replace it.</p>' : "") +
         '<div class="opt"><div class="opt-label">Colour <span>' + esc(c.name) + '</span></div><div class="swatches big" role="group" aria-label="Colour">' +
         p.colors.map(function (k, i) { return '<button class="sw" style="--c:' + esc(k.swatch || k.hex) + '" data-ci="' + i + '" aria-pressed="' + (i === st.ci) + '" aria-label="' + esc(k.name) + '" title="' + esc(k.name) + '"></button>'; }).join("") + "</div>" + (c.note ? '<p class="color-note">' + esc(c.note) + "</p>" : "") + "</div>" +
