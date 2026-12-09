@@ -122,6 +122,7 @@ def news_footer():
 <script src="data/products.js"></script>
 <script src="js/cut.js"></script>
 <script src="js/app.js"></script>
+<script async type="text/javascript" src="https://static.klaviyo.com/onsite/js/Uqzp47/klaviyo.js"></script>
 """
 
 def newsletter():
