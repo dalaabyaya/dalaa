@@ -344,8 +344,8 @@ story = head("Our Story | Dalaa by Aya",
   <div class="wrap">
     <div class="vis sx">{ph("storyFrustration", "Your photo goes here", "t-cream", "A Dalaa piece")}</div>
     <div><span class="num sx">ii. The frustration</span><h2 class="sx split">{words("The same designs. The same nudes.")}</h2>
-      <p class="sx" style="--d:2">I can't deny there are other Australian modest clothing lines out there. But I'm sure we've all seen enough of the identical nude palettes across the board.</p>
-      <p class="big sx" style="--d:3">We're sick of seeing the same designs over and over again.</p></div>
+      <p class="sx" style="--d:2">With Australian modest-wear, there are common themes seen across the board. The identical nude palettes and very familiar silhouettes that seem to be copy-pasted from brand to brand.</p>
+      <p class="sx" style="--d:3">Not only does this add friction for people who are new to dressing modestly. This highlighted to me the lack of options for those seeking more coverage and have exquisite taste. That’s why I created Dalaa.</p></div>
   </div>
 </section>
 
