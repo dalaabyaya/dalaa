@@ -444,7 +444,7 @@ philo = head("Philosophy of Dalaa | Dalaa by Aya",
   <div class="wrap">
     <span class="eyebrow sx">The Stepping Stone line</span>
     <h2 class="lit">This is why I have created a “Stepping Stone” line.</h2>
-    <p class="philo-bridge sx">Think of this line as a bridge for those wanting to dress more modestly but don’t want to sacrifice their self-expression or just don’t know where to start.</p>
+    <p class="philo-bridge sx">Think of this line as a bridge for those wanting to dress more modestly but don’t know how to do it without compromising their style or just don’t know where to start.</p>
     <span class="script welcome sx" style="--d:1">Dalaa is here to support you wherever you are in your modest journey x</span>
     <div class="sx" style="--d:2"><a class="btn btn-primary btn-glow" href="shop.html?type=Stepping%20Stone">Shop Stepping Stone</a></div>
   </div>
