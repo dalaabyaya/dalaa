@@ -274,6 +274,20 @@
       .then(function (r) { if (!r.ok) throw new Error("bad"); form.reset(); msgEl.textContent = okMsg; })
       .catch(function () { msgEl.textContent = "Hmm, that didn't go through. Please try again in a moment."; });
   }
+  function klaviyoSubscribe(form, msgEl) {
+    var k = S.klaviyo, email = form.querySelector("input[type=email]").value.trim();
+    var source = form.classList.contains("nform-s") ? "Website footer: Letters from Dalaa" : "Website: Letters from Dalaa";
+    msgEl.textContent = "Sending…";
+    fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + encodeURIComponent(k.companyId), {
+      method: "POST",
+      headers: { "content-type": "application/vnd.api+json", accept: "application/vnd.api+json", revision: "2026-10-15" },
+      body: JSON.stringify({ data: { type: "subscription", attributes: { custom_source: source, profile: { data: { type: "profile", attributes: {
+        email: email, subscriptions: { email: { marketing: { consent: "SUBSCRIBED" } } } } } } },
+        relationships: { list: { data: { type: "list", id: k.listId } } } } })
+    })
+      .then(function (r) { if (!r.ok) throw new Error("bad"); form.reset(); msgEl.textContent = "Almost there, gorgeous! Check your inbox to confirm your email ♡"; })
+      .catch(function () { msgEl.textContent = "Hmm, that didn't go through. Please try again in a moment."; });
+  }
   function initForms() {
     $$("form[data-newsletter]").forEach(function (f) {
       var msg = f.parentElement.querySelector(".form-msg") || f.nextElementSibling;
@@ -281,7 +295,8 @@
         e.preventDefault();
         var em = f.querySelector("input[type=email]");
         if (!em.value || !em.checkValidity()) { msg.textContent = "Please enter a valid email, gorgeous."; em.focus(); return; }
-        if (S.newsletterEndpoint) sendForm(f, S.newsletterEndpoint, "You're on the list, gorgeous ♡", msg);
+        if (S.klaviyo && S.klaviyo.companyId && S.klaviyo.listId) klaviyoSubscribe(f, msg);
+        else if (S.newsletterEndpoint) sendForm(f, S.newsletterEndpoint, "You're on the list, gorgeous ♡", msg);
         else msg.textContent = "Signups aren't switched on yet, so we haven't saved your email. Follow along on Instagram in the meantime ♡";
       });
     });

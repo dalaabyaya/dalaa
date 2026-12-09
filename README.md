@@ -32,7 +32,7 @@ Logos: `assets/img/logo-pink*.png` (primary) and `assets/img/logo-black*.png` (a
 ## What is NOT live yet (the site says so honestly)
 
 1. **Checkout and payments.** The bag button reads "Checkout opens soon". No order or payment can happen until a platform is connected.
-2. **Newsletter and contact form.** With no endpoint set, the site tells visitors their email has not been saved. Paste a form endpoint (Mailchimp, Klaviyo, Formspree) into `newsletterEndpoint` / `contactEndpoint` in `data/settings.js`.
+2. **Contact form.** With no endpoint set, it opens the visitor's email app (or asks them to use Instagram). Paste a form endpoint (e.g. Formspree) into `contactEndpoint` in `data/settings.js`. Newsletter signups are live: they go to the Klaviyo "Email List" (`klaviyo` in `data/settings.js`), which uses double opt-in, and Klaviyo.js loads on every page for the sign-up pop-up.
 3. **Accounts.** The account icon explains accounts arrive with the store platform.
 4. **Products.** All six products are labelled placeholders with no prices. Prices show "Price TBC".
 5. **"To be confirmed" tags** appear for shipping times/costs, returns and size measurements until you fill them in.

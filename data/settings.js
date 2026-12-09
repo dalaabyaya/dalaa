@@ -41,8 +41,16 @@ window.DALAA_SETTINGS = {
     location: "Melbourne, Victoria, Australia"
   },
 
-  /* Newsletter + contact form delivery.
-     Paste a form endpoint from Mailchimp, Klaviyo, Formspree etc.
+  /* Newsletter signups go to Klaviyo: companyId is the public site key,
+     listId is the "Email List" in Klaviyo. Clear listId to switch off. */
+  klaviyo: {
+    companyId: "Uqzp47",
+    listId: "Wq3xns"
+  },
+
+  /* Other form delivery.
+     Paste a form endpoint from Mailchimp, Formspree etc.
+     newsletterEndpoint is only used if Klaviyo above is switched off.
      While empty, the site is honest that signups are not saved yet. */
   newsletterEndpoint: "",
   contactEndpoint: "",
