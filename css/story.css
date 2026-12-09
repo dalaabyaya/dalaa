@@ -226,7 +226,7 @@
 .philo-page.story-ready .sx:not(.is-in),.story-ready .philo-page .sx:not(.is-in){animation:none}
 
 /* ---- Philosophy page: one consistent type system ----
-   Playfair Display (upright) = every statement, quote and heading
+   Bodoni Moda (upright) = every statement, quote and heading
    Jost = body text and small labels
    Birthstone = only the signature touches ("Dalaa" in the title, "with love, Aya") */
 :root body.philo-page .philo .philo-q,

@@ -52,5 +52,5 @@ Before accepting real orders:
 
 ## Notes
 
-- Fonts load from Google Fonts (Cormorant Garamond, Jost, Birthstone, Aref Ruqaa).
+- Fonts load from Google Fonts: Bodoni Moda (headings), Jost (body text) and Birthstone (script touches). The Arabic font is in `assets/fonts/`.
 - SEO: pages have titles, descriptions and Open Graph tags; product pages add Product structured data. Product pages are built in the browser, so moving to Shopify will give stronger search results for individual products.

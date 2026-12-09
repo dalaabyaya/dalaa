@@ -17,7 +17,7 @@
   --black:#1C1517;
   --muted:#6E5A55;
   --line:rgba(43,22,18,.14);
-  --serif:"Playfair Display",Georgia,"Times New Roman",serif;
+  --serif:"Bodoni Moda","Didot","Bodoni 72",Georgia,"Times New Roman",serif;
   --sans:"Jost","Helvetica Neue",Arial,sans-serif;
   --script:"Birthstone","Snell Roundhand","Brush Script MT",cursive;
   --arabic:"Dalaa Arabic","Amiri","Traditional Arabic",serif;
@@ -531,7 +531,7 @@ html.cut-wait::after{content:"";position:fixed;inset:0;z-index:9998;background:#
 .leaf-front:before{background:linear-gradient(180deg,rgba(10,8,8,.38),rgba(10,8,8,0) 24%,rgba(10,8,8,0) 58%,rgba(10,8,8,.55))}
 .leaf-front .cv-frame,.cv-frame{position:absolute;inset:9px;border:1px solid rgba(255,255,255,.35);z-index:2;pointer-events:none}
 .cv-top{top:20px;text-shadow:none}
-.cv-mast{font-family:"Bodoni Moda","Playfair Display","Didot",var(--serif);font-weight:400;font-size:clamp(17px,1.9vw,27px);letter-spacing:.38em;margin-left:.38em;color:#fff}
+.cv-mast{font-family:"Bodoni Moda","Didot",var(--serif);font-weight:400;font-size:clamp(17px,1.9vw,27px);letter-spacing:.38em;margin-left:.38em;color:#fff}
 .cv-by{font-family:var(--serif);font-style:italic;font-size:clamp(11px,1vw,14px);letter-spacing:.06em;color:#E6CFC8;margin:3px 0 0 0;transform:none;text-shadow:none}
 .cv-no{left:22px;bottom:20px;font-size:8.5px;letter-spacing:.32em;text-shadow:none;opacity:.9}
 .cv-type{right:22px;bottom:18px;font-size:13px;text-shadow:none}
@@ -603,12 +603,12 @@ html.cut-wait::after{content:"";position:fixed;inset:0;z-index:9998;background:#
 .cm .tag:not(.ph-flag){display:none}
 .cm .tag.ph-flag{display:none}
 .cv-mast{position:absolute;z-index:2;left:1cqw;right:1cqw;top:6.5cqw;width:98cqw;height:auto;overflow:visible;fill:#fff;
-  font-family:"Bodoni Moda","Playfair Display","Didot","Bodoni 72",var(--serif);font-weight:400;filter:drop-shadow(0 1px 14px rgba(0,0,0,.35))}
+  font-family:"Bodoni Moda","Didot","Bodoni 72",var(--serif);font-weight:400;filter:drop-shadow(0 1px 14px rgba(0,0,0,.35))}
 .cv-by{position:absolute;z-index:2;right:7cqw;top:30cqw;font-family:var(--script);font-style:normal;font-weight:400;letter-spacing:0;margin:0;font-size:9.5cqw;line-height:1;color:#FF7EC8;transform:rotate(-5deg);text-shadow:0 1px 10px rgba(0,0,0,.55)}
 .cv-date{position:absolute;z-index:2;left:6cqw;right:6cqw;top:3.4cqw;display:flex;justify-content:space-between;font-size:2.5cqw;letter-spacing:.22em;text-transform:uppercase;color:#fff;opacity:.92}
 .cv-lines{position:absolute;z-index:2;left:6cqw;bottom:14cqw;width:72%;color:#fff;display:block;line-height:1}
 .cv-lines small{display:block;font-size:3cqw;letter-spacing:.26em;text-transform:uppercase;margin-bottom:2.4cqw;opacity:.95}
-.cv-lines b{display:block;font-family:"Bodoni Moda","Playfair Display","Didot",var(--serif);font-weight:400;font-size:11.5cqw;line-height:.98;letter-spacing:-.01em;text-shadow:0 2px 22px rgba(0,0,0,.45)}
+.cv-lines b{display:block;font-family:"Bodoni Moda","Didot",var(--serif);font-weight:400;font-size:11.5cqw;line-height:.98;letter-spacing:-.01em;text-shadow:0 2px 22px rgba(0,0,0,.45)}
 .cv-lines i{display:block;font-style:normal;font-size:3.4cqw;letter-spacing:.24em;margin-top:3cqw}
 .cv-code{position:absolute;z-index:2;right:6cqw;bottom:5cqw;width:19cqw;padding:1.2cqw 1.4cqw .6cqw;background:#fff;text-align:center;line-height:1}
 .cv-code span{display:block;height:7cqw;background:repeating-linear-gradient(90deg,#111 0 .5cqw,#fff .5cqw .9cqw,#111 .9cqw 1.9cqw,#fff 1.9cqw 2.3cqw,#111 2.3cqw 2.6cqw,#fff 2.6cqw 3.4cqw)}
