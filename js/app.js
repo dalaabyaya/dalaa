@@ -297,7 +297,7 @@
         email: email, subscriptions: { email: { marketing: { consent: "SUBSCRIBED" } } } } } } },
         relationships: { list: { data: { type: "list", id: k.listId } } } } })
     })
-      .then(function (r) { if (!r.ok) throw new Error("bad"); form.reset(); msgEl.textContent = "Almost there, gorgeous! Check your inbox to confirm your email ♡"; })
+      .then(function (r) { if (!r.ok) throw new Error("bad"); form.reset(); msgEl.textContent = "You're on the list, gorgeous ♡ You'll hear first when our latest drops land."; })
       .catch(function () { msgEl.textContent = "Hmm, that didn't go through. Please try again in a moment."; });
   }
   function initForms() {
