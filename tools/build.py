@@ -333,7 +333,7 @@ story = head("Our Story | Dalaa by Aya",
   <span class="ghost" data-speed="-0.14" aria-hidden="true">i</span>
   <div class="wrap">
     <div><span class="num sx">i. The struggle</span><h2 class="sx split">{words("Shopping was the unexpected challenge.")}</h2>
-      <p class="sx" style="--d:2">As a Muslim girl growing up in the West, alongside all the other challenges young diaspora face, came one I never saw coming: shopping.</p>
+      <p class="sx" style="--d:2">As a Muslim girl growing up in the West, alongside all the other challenges young diaspora face, I was introduced to one I did not expect to have: shopping.</p>
       <p class="sx" style="--d:3">Finding clothes with enough coverage was no easy feat. Walking into a shop and finding a stylish full-length top, or a dress that ticks every box? Nearly impossible.</p></div>
   </div>
 </section>
