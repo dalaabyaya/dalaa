@@ -43,14 +43,14 @@
       id: "obsidian-sparkle", slug: "obsidian-sparkle",
       name: "Obsidian Sparkle", type: "Full-length top", line: "Stepping Stone", price: 79, badge: "New", featured: true,
       sizes: SIZES,
-      description: "A full-length top in deep obsidian black, with a high neckline and wide bell sleeves finished in sequin lace. Full coverage that still catches the light when you move. Handmade in Melbourne.",
+      description: "A full-length top in deep obsidian black, with a high neckline and wide bell sleeves finished in sequin lace. Full coverage that still catches the light when you move. Composition: 95% cotton, 5% spandex. Handmade in Melbourne.",
       specs: [
         ["Style", "Full-length top"],
         ["Neckline", "High neck"],
         ["Sleeves", "Wide bell sleeves with sequin lace panels"],
         ["Colours", "Black, or your choice of fabric"],
         ["Sizes", "XS, S, M, L, XL"],
-        ["Fabric", "TBC"],
+        ["Fabric", "95% cotton, 5% spandex"],
         ["Fit", "TBC"],
         ["Length", "TBC"],
         ["Made", "Handmade in Melbourne"]

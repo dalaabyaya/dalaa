@@ -45,7 +45,7 @@ window.DALAA_SETTINGS = {
      and product photos are blurred with a diagonal "Available soon" band.
      Set enabled to false to show prices and photos again. */
   comingSoon: {
-    enabled: true,
+    enabled: false,
     label: "Available soon"
   },
 
