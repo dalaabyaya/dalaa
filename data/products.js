@@ -26,11 +26,7 @@
   var SIZES = ["XS", "S", "M", "L", "XL"];
   function p(o) { o.placeholder = true; o.sizes = SIZES; return o; }
   var SPARKLE_PHOTOS = ["assets/products/obsidian-sparkle-cover.jpg", "assets/products/obsidian-sparkle.jpg", "assets/products/obsidian-sparkle-2.jpg"];
-  var DENIM_PHOTOS = ["assets/products/denim-tie-top.jpg", "assets/products/denim-tie-top-2.jpg",
-    "assets/products/denim-tie-top-3.jpg",
-    "assets/products/denim-tie-top-4.jpg",
-    "assets/products/denim-tie-top-5.jpg",
-    "assets/products/denim-tie-top-6.jpg"];
+  var DENIM_PHOTOS = ["assets/products/denim-tie-top-front.jpg", "assets/products/denim-tie-top-side.jpg", "assets/products/denim-tie-top-detail.jpg"];
 
   window.DALAA_PRODUCTS = [
     p({
