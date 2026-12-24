@@ -26,7 +26,11 @@
   var SIZES = ["XS", "S", "M", "L", "XL"];
   function p(o) { o.placeholder = true; o.sizes = SIZES; return o; }
   var SPARKLE_PHOTOS = ["assets/products/obsidian-sparkle-cover.jpg", "assets/products/obsidian-sparkle.jpg", "assets/products/obsidian-sparkle-2.jpg"];
-  var DENIM_PHOTOS = ["assets/products/denim-tie-top.jpg", "assets/products/denim-tie-top-2.jpg"];
+  var DENIM_PHOTOS = ["assets/products/denim-tie-top.jpg", "assets/products/denim-tie-top-2.jpg",
+    "assets/products/denim-tie-top-3.jpg",
+    "assets/products/denim-tie-top-4.jpg",
+    "assets/products/denim-tie-top-5.jpg",
+    "assets/products/denim-tie-top-6.jpg"];
 
   window.DALAA_PRODUCTS = [
     p({
@@ -67,7 +71,7 @@
     /* A real piece: Asymmetrical denim tie top. */
     {
       id: "asymmetrical-denim-tie-top", slug: "asymmetrical-denim-tie-top",
-      name: "Asymmetrical denim tie top", type: "Top", price: 69, badge: "New", featured: true,
+      name: "Asymmetrical denim tie top", type: "Top", price: 97, badge: "New", featured: true,
       sizes: SIZES,
       description: "A structured dark denim top with an asymmetrical wrap front, fastened with two hand-tied bows and finished with contrast white topstitching. Wide, flared sleeves give it a modest, relaxed shape with plenty of drama. Handmade in Melbourne.",
       specs: [

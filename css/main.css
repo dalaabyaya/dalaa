@@ -377,7 +377,7 @@ section.s{padding:104px 0}
 .related h2{font-size:clamp(34px,4vw,52px);text-align:center;margin:70px 0 40px}
 @media (max-width:900px){
   .pdp{grid-template-columns:1fr;gap:34px}
-  .gallery{grid-template-columns:1fr}
+  .gallery{grid-template-columns:minmax(0,1fr)}
   .thumbs{flex-direction:row;order:2}
   .thumb{width:68px}
   .pdp-info{position:static}
