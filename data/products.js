@@ -48,11 +48,8 @@
         ["Style", "Full-length top"],
         ["Neckline", "High neck"],
         ["Sleeves", "Wide bell sleeves with sequin lace panels"],
-        ["Colours", "Black, or your choice of fabric"],
         ["Sizes", "XS, S, M, L, XL"],
         ["Fabric", "95% cotton, 5% spandex"],
-        ["Fit", "TBC"],
-        ["Length", "TBC"],
         ["Made", "Handmade in Melbourne"]
       ],
       colors: [
@@ -75,11 +72,8 @@
         ["Neckline", "Asymmetrical wrap"],
         ["Closure", "Two side tie bows"],
         ["Sleeves", "Wide flared sleeves, contrast topstitching"],
-        ["Colours", "Dark denim"],
         ["Sizes", "XS, S, M, L, XL"],
         ["Fabric", "TBC"],
-        ["Fit", "TBC"],
-        ["Length", "TBC"],
         ["Made", "Handmade in Melbourne"]
       ],
       colors: [
