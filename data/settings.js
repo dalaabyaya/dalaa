@@ -9,7 +9,7 @@ window.DALAA_SETTINGS = {
   announcement: {
     enabled: true,
     messages: [
-      "Free shipping AUS wide"
+      "دلعي نفسك"
       // "New drop landing Friday ♡",
       // "Free shipping on orders over $XX ♡",
     ],
