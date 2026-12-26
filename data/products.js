@@ -50,7 +50,7 @@
       sizeFit: [
         "Batwing fit in a stretchy cotton (95% cotton, 5% spandex). Choose your size by your waist measurement.",
         "Regular or Tall: only select Tall if you are 160 cm or taller. The Tall option gives you a longer sleeve, with a 155 cm wingspan instead of 150 cm. The length of the top stays the same, as it is already long and stretchy.",
-        "Top length: XS 60 cm, S 63 cm, M 65 cm, L 67 cm."
+        "Top length: XS 60 cm, S 63 cm, M 63 cm, L 65 cm."
       ],
       sizeGuide: {
         note: "Batwing fit, made in a stretchy cotton. Pick your size by your waist. Every piece is handmade, so allow a little wiggle room.",
@@ -58,8 +58,8 @@
         rows: [
           ["XS", "60–65", "60", "150", "155"],
           ["S",  "66–71", "63", "150", "155"],
-          ["M",  "72–77", "65", "150", "155"],
-          ["L",  "about 80", "67", "150", "155"]
+          ["M",  "72–77", "63", "150", "155"],
+          ["L",  "about 80", "65", "150", "155"]
         ],
         footnote: "Measurements in cm. Top length is from the shoulder to the hem. Wingspan is cuff to cuff across the back, arms out. Only select Tall if you are 160 cm or taller: it gives a longer sleeve, and the length stays the same."
       },
