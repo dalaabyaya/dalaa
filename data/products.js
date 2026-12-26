@@ -75,11 +75,7 @@
       ],
       colors: [
         { name: "Black", hex: "#0E0B0C", images: SPARKLE_PHOTOS,
-          stock: { "2XS": 5, XS: 5, S: 5, M: 5, L: 5 } },
-        { name: "Your choice of fabric", hex: "#C8A98F",
-          swatch: "conic-gradient(from 30deg,#F7C6DA,#D6246E,#7B4B94,#2F6F8F,#E8B04B,#F7C6DA)",
-          note: "Have a specific fabric in mind? Drop off your own fabric for 10% off",
-          images: SPARKLE_PHOTOS, stock: { "2XS": 10, XS: 10, S: 10, M: 10, L: 10 } }
+          stock: { "2XS": 5, XS: 5, S: 5, M: 5, L: 5 } }
       ]
     },
     /* A real piece: Asymmetrical denim tie top. */
