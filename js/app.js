@@ -71,6 +71,7 @@
   function save() { try { localStorage.setItem(CART_KEY, JSON.stringify(cart)); } catch (e) {} }
   function stockFor(id, colorName, size) {
     var p = byId(id); if (!p) return 0; var c = byColor(p, colorName); if (!c) return 0;
+    size = String(size).replace(/ \(Tall\)$/, ""); // Tall shares stock with its size
     return (c.stock && c.stock[size]) || 0;
   }
   // drop anything that no longer exists, clamp to stock

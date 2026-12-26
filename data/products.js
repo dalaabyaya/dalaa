@@ -42,23 +42,43 @@
     {
       id: "obsidian-sparkle", slug: "obsidian-sparkle",
       name: "Obsidian Sparkle", type: "Full-length top", line: "Stepping Stone", price: 79, badge: "New", featured: true,
-      sizes: SIZES,
+      sizes: ["XS", "S", "M", "L"],
+      fits: [
+        { name: "Regular", note: "Wingspan 150 cm" },
+        { name: "Tall", note: "Only for 160 cm and taller. Longer sleeves: wingspan 155 cm." }
+      ],
+      sizeFit: [
+        "Batwing fit in a stretchy cotton (95% cotton, 5% spandex). Choose your size by your waist measurement.",
+        "Regular or Tall: only select Tall if you are 160 cm or taller. The Tall option gives you a longer sleeve, with a 155 cm wingspan instead of 150 cm. The length of the top stays the same, as it is already long and stretchy.",
+        "Top length: XS 60 cm, S 63 cm, M 65 cm, L 67 cm."
+      ],
+      sizeGuide: {
+        note: "Batwing fit, made in a stretchy cotton. Pick your size by your waist. Every piece is handmade, so allow a little wiggle room.",
+        columns: ["Size", "Waist", "Top length", "Wingspan", "Wingspan (Tall)"],
+        rows: [
+          ["XS", "60–65", "60", "150", "155"],
+          ["S",  "66–71", "63", "150", "155"],
+          ["M",  "72–77", "65", "150", "155"],
+          ["L",  "about 80", "67", "150", "155"]
+        ],
+        footnote: "Measurements in cm. Top length is from the shoulder to the hem. Wingspan is cuff to cuff across the back, arms out. Only select Tall if you are 160 cm or taller: it gives a longer sleeve, and the length stays the same."
+      },
       description: "A full-length top in deep obsidian black, with a high neckline and wide bell sleeves finished in sequin lace. Full coverage that still catches the light when you move. Composition: 95% cotton, 5% spandex. Handmade in Melbourne.",
       specs: [
         ["Style", "Full-length top"],
         ["Neckline", "High neck"],
         ["Sleeves", "Wide bell sleeves with sequin lace panels"],
-        ["Sizes", "XS, S, M, L, XL"],
+        ["Sizes", "XS, S, M, L (Regular or Tall)"],
         ["Fabric", "95% cotton, 5% spandex"],
         ["Made", "Handmade in Melbourne"]
       ],
       colors: [
         { name: "Black", hex: "#0E0B0C", images: SPARKLE_PHOTOS,
-          stock: { XS: 5, S: 5, M: 5, L: 5, XL: 5 } },
+          stock: { XS: 5, S: 5, M: 5, L: 5 } },
         { name: "Your choice of fabric", hex: "#C8A98F",
           swatch: "conic-gradient(from 30deg,#F7C6DA,#D6246E,#7B4B94,#2F6F8F,#E8B04B,#F7C6DA)",
           note: "Have a specific fabric in mind? Drop off your own fabric for 10% off",
-          images: SPARKLE_PHOTOS, stock: { XS: 10, S: 10, M: 10, L: 10, XL: 10 } }
+          images: SPARKLE_PHOTOS, stock: { XS: 10, S: 10, M: 10, L: 10 } }
       ]
     },
     /* A real piece: Asymmetrical denim tie top. */

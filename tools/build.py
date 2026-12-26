@@ -491,7 +491,7 @@ info = head("Contact, Shipping & FAQs | Dalaa by Aya",
 <section id="faqs"><h2>FAQs</h2>
   <div class="acc">
     <details><summary>Is Dalaa really handmade?</summary><div class="acc-body"><p>Yes. Dalaa is a handmade modest clothing brand based in Melbourne, Australia.</p></div></details>
-    <details><summary>How do I find my size?</summary><div class="acc-body"><p>Open the size guide on any product page. <span class="tbc">measurements to be added</span></p></div></details>
+    <details><summary>How do I find my size?</summary><div class="acc-body"><p>Open the size guide on any product page.</p></div></details>
     <details><summary>Can I place an order right now?</summary><div class="acc-body"><p>Online checkout isn't switched on yet. Join the newsletter or follow along on Instagram to hear the moment it is.</p></div></details>
     <details><summary>What do I do if something isn't right with my order?</summary><div class="acc-body"><p>Get in touch using the form above and we'll sort it out together.</p></div></details>
   </div>

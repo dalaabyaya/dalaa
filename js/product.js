@@ -11,7 +11,7 @@
       root.innerHTML = '<div class="empty" style="padding:110px 0"><span class="script" style="font-size:64px">Oh no, gorgeous</span><p>We couldn\'t find that piece.</p><a class="btn btn-primary" href="shop.html">Back to the collection</a></div>';
       return;
     }
-    var st = { ci: 0, size: "", qty: 1, img: 0 };
+    var st = { ci: 0, size: "", qty: 1, img: 0, fit: (p.fits && p.fits[0].name) || "" };
     for (var i = 0; i < p.colors.length; i++) { var t = 0; Object.keys(p.colors[i].stock || {}).forEach(function (k) { t += p.colors[i].stock[k]; }); if (t > 0) { st.ci = i; break; } }
     var fromURL = new URLSearchParams(location.search).get("c"); if (fromURL && p.colors[+fromURL]) st.ci = +fromURL;
 
@@ -29,7 +29,8 @@
 
     function color() { return p.colors[st.ci]; }
     function stock(size) { return (color().stock && color().stock[size]) || 0; }
-    function remaining() { return Math.max(0, stock(st.size) - D.cart.qtyOf(p.id, color().name, st.size)); }
+    function cartSize() { return st.size + (st.fit === "Tall" ? " (Tall)" : ""); }
+    function remaining() { return Math.max(0, stock(st.size) - D.cart.qtyOf(p.id, color().name, cartSize())); }
     function nImgs() { return color().images.length || 4; } // real photos only; placeholders keep 4 slots
 
     function draw() {
@@ -48,12 +49,14 @@
         p.colors.map(function (k, i) { return '<button class="sw" style="--c:' + esc(k.swatch || k.hex) + '" data-ci="' + i + '" aria-pressed="' + (i === st.ci) + '" aria-label="' + esc(k.name) + '" title="' + esc(k.name) + '"></button>'; }).join("") + "</div>" + (c.note ? '<p class="color-note">' + esc(c.note) + "</p>" : "") + "</div>" +
         '<div class="opt"><div class="opt-label">Size <button data-open="sizeguide">Size guide</button></div><div class="size-row" role="group" aria-label="Size">' +
         p.sizes.map(function (z) { return '<button class="chip" data-size="' + esc(z) + '" aria-pressed="' + (z === st.size) + '"' + (stock(z) < 1 ? " disabled" : "") + ">" + esc(z) + "</button>"; }).join("") + "</div></div>" +
+        (p.fits ? '<div class="opt"><div class="opt-label">Fit <span>' + esc(st.fit) + '</span></div><div class="size-row" role="group" aria-label="Fit">' + p.fits.map(function (x) { return '<button class="chip" data-fit="' + esc(x.name) + '" aria-pressed="' + (x.name === st.fit) + '">' + esc(x.name) + '</button>'; }).join("") + '</div><p class="color-note">' + esc((p.fits.filter(function (x) { return x.name === st.fit; })[0] || {}).note || "") + '</p></div>' : "") +
         '<p class="stock-note" id="stock-note" aria-live="polite"></p>' +
         '<div class="buy-row"><div class="qty" role="group" aria-label="Quantity"><button data-q="-1" aria-label="Decrease quantity">−</button><output id="qty">' + st.qty + '</output><button data-q="1" aria-label="Increase quantity">+</button></div>' +
         '<button class="btn btn-primary" id="add"' + (sold ? " disabled" : "") + ">" + (sold ? "Sold out" : "Add to bag, gorgeous") + "</button></div>" +
         '<div class="perks"><span>♡ Handmade in Melbourne</span><span>♡ Prices in AUD</span></div>' +
         '<div class="acc">' +
         '<details><summary>Description</summary><div class="acc-body"><p>' + esc(p.description) + "</p></div></details>" +
+        (p.sizeFit ? '<details open><summary>Size &amp; fit</summary><div class="acc-body">' + p.sizeFit.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") + '<p><button class="link-u" data-open="sizeguide">View the size chart</button></p></div></details>' : "") +
         '<details><summary>Specifications</summary><div class="acc-body">' + specsHTML() + "</div></details>" +
         "<details><summary>Fabric &amp; care</summary><div class=\"acc-body\"><p>" + esc(p.fabricCare || S.defaultFabricCare) + "</p></div></details>" +
         "<details><summary>Shipping &amp; returns</summary><div class=\"acc-body\"><p>Shipping time: " + tbc(S.shipping.domesticTime) + " &nbsp; Cost: " + tbc(S.shipping.domesticCost) + '</p><p>Returns: ' + tbc(S.shipping.returnsWindow) + ' · <a class="link-u" style="font-size:11px" href="info.html#shipping">Full details</a></p></div></details></div></div>';
@@ -73,19 +76,26 @@
     }
 
     draw();
+    // this product's own size guide, if it has one
+    if (p.sizeGuide) {
+      var g = p.sizeGuide, sgb = $("#sg-body");
+      if (sgb) sgb.innerHTML = "<p>" + esc(g.note) + '</p><table class="sg"><thead><tr>' + g.columns.map(function (h) { return "<th>" + esc(h) + "</th>"; }).join("") + "</tr></thead><tbody>" +
+        g.rows.map(function (r) { return "<tr>" + r.map(function (c) { return "<td>" + esc(c) + "</td>"; }).join("") + "</tr>"; }).join("") + '</tbody></table><p style="font-size:14px">' + esc(g.footnote || "Measurements in cm.") + "</p>";
+    }
 
     root.addEventListener("click", function (e) {
       var b;
       if ((b = e.target.closest(".thumb"))) { st.img = +b.dataset.img; draw(); return; }
       if ((b = e.target.closest(".sw[data-ci]"))) { st.ci = +b.dataset.ci; st.img = 0; if (st.size && stock(st.size) < 1) st.size = ""; st.qty = 1; draw(); return; }
       if ((b = e.target.closest(".chip[data-size]"))) { st.size = b.dataset.size; st.qty = 1; draw(); return; }
+      if ((b = e.target.closest(".chip[data-fit]"))) { st.fit = b.dataset.fit; st.qty = 1; draw(); return; }
       if ((b = e.target.closest("[data-q]"))) {
         var max = st.size ? Math.max(1, remaining()) : 10, next = st.qty + +b.dataset.q;
         st.qty = Math.min(max, Math.max(1, next)); $("#qty").textContent = st.qty; return;
       }
       if (e.target.closest("#add")) {
         if (!st.size) { $("#stock-note").textContent = "Choose a size first, gorgeous."; return; }
-        var r = D.cart.add(p.id, color().name, st.size, st.qty);
+        var r = D.cart.add(p.id, color().name, cartSize(), st.qty);
         if (r.ok) { D.toast(r.capped ? "Added, that's every one we have ♡" : "Added to your bag. You've got good taste ♡"); D.openCart(); st.qty = 1; draw(); }
         else $("#stock-note").textContent = r.reason === "max" ? "You already have every one we have in your bag." : "Sorry gorgeous, that size is sold out.";
       }
