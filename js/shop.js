@@ -29,7 +29,8 @@
      matched against each product's optional `line`) followed by the product types. */
   var LINES = (window.DALAA_SETTINGS && window.DALAA_SETTINGS.clothingLines) || [];
   var allTypes = uniq(LINES.concat(P.map(function (p) { return p.line; }).filter(Boolean), P.map(function (p) { return p.type; })));
-  var allSizes = uniq([].concat.apply([], P.map(function (p) { return p.sizes; })));
+  var SIZE_ORDER = ["2XS", "XS", "S", "M", "L", "XL"];
+  var allSizes = uniq([].concat.apply([], P.map(function (p) { return p.sizes; }))).sort(function (a, b) { return (SIZE_ORDER.indexOf(a) + 1 || 99) - (SIZE_ORDER.indexOf(b) + 1 || 99); });
   var colorMap = {}; P.forEach(function (p) { p.colors.forEach(function (c) { if (!colorMap[c.hex]) colorMap[c.hex] = c.name.replace(/\s*\(placeholder\)/i, ""); }); });
   var swatchMap = {}; P.forEach(function (p) { p.colors.forEach(function (c) { if (c.swatch && !swatchMap[c.hex]) swatchMap[c.hex] = c.swatch; }); });
   var anyPrice = P.some(function (p) { return p.price != null; });
