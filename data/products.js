@@ -41,7 +41,7 @@
     /* A real piece: Obsidian Sparkle. (Not wrapped in p(), so it is not marked as a placeholder.) */
     {
       id: "obsidian-sparkle", slug: "obsidian-sparkle",
-      name: "Obsidian Sparkle", type: "Full-length top", line: "Stepping Stone", price: 79, badge: "New", featured: true,
+      name: "Obsidian Sparkle", type: "Full-length top", line: "Stepping Stone", price: 87, badge: "New", featured: true,
       sizes: ["XS", "S", "M", "L"],
       fits: [
         { name: "Regular", note: "Wingspan 150 cm" },
