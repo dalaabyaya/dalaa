@@ -66,7 +66,7 @@
       },
       description: "A full-length top in deep obsidian black, with a high neckline and wide bell sleeves finished in sequin lace. Full coverage that still catches the light when you move. Composition: 95% cotton, 5% spandex. Handmade in Melbourne.",
       specs: [
-        ["Style", "Full-length top"],
+        ["Style", "Full-length batwing top"],
         ["Neckline", "High neck"],
         ["Sleeves", "Wide bell sleeves with sequin lace panels"],
         ["Sizes", "2XS, XS, S, M, L (Regular or Tall)"],
