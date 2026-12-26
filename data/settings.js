@@ -9,7 +9,7 @@ window.DALAA_SETTINGS = {
   announcement: {
     enabled: true,
     messages: [
-      "دلعي نفسك"
+      "Free shipping AUS wide"
       // "New drop landing Friday ♡",
       // "Free shipping on orders over $XX ♡",
     ],
@@ -77,7 +77,7 @@ window.DALAA_SETTINGS = {
   shipping: {
     cartNote: "Shipping calculated at checkout.",
     domesticTime: "TBC",
-    domesticCost: "TBC",
+    domesticCost: "Free Australia-wide",
     freeShippingOver: "",       // e.g. 150 (leave empty for none)
     internationalNote: "TBC",
     madeToOrderNote: "TBC",

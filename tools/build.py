@@ -48,7 +48,7 @@ def head(title, desc, extra="", bodyclass=""):
 {extra}</head>
 <body{bodyclass}>
 <a class="skip" href="#main">Skip to content</a>
-<div class="announce" id="announce" role="region" aria-label="Announcement"><span class="arabic" lang="ar" dir="rtl">دلعي نفسك</span></div>
+<div class="announce" id="announce" role="region" aria-label="Announcement"><span>Free shipping AUS wide</span></div>
 <header class="header">
   <div class="wrap">
     <button class="icon-btn menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">{ICON['menu']}</button>
@@ -179,7 +179,7 @@ STORY_EXTRA = ('<link rel="stylesheet" href="css/story.css">\n'
 
 
 # ------------------------------------------------------------------ HOME
-phrases = ["Modest, but never ordinary", "Handmade in Melbourne", "A little extra never hurt", "Blending in was never an option", "Pretty things for girls with personality"]
+phrases = ["Modest, but never ordinary", "Handmade in Melbourne", "Pretty things for girls with personality"]
 tick = "".join(f'<span>{p}</span><img src="assets/img/kiss.png" alt="">' for p in phrases)
 
 home = head("Dalaa by Aya | Handmade modest fashion, Melbourne",

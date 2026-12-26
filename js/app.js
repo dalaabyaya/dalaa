@@ -333,7 +333,11 @@
       if (A.enabled === false || !A.messages || !A.messages.length) a.hidden = true;
       else {
         var i = 0, el = $("span", a);
-        var set = function () { var m = esc(A.messages[i % A.messages.length]); el.innerHTML = A.link ? '<a href="' + esc(A.link) + '">' + m + "</a>" : m; };
+        var set = function () {
+          var raw = A.messages[i % A.messages.length], m = esc(raw), ar = /[\u0600-\u06FF]/.test(raw);
+          el.className = ar ? "arabic" : ""; if (ar) { el.setAttribute("lang", "ar"); el.setAttribute("dir", "rtl"); } else { el.removeAttribute("lang"); el.removeAttribute("dir"); }
+          el.innerHTML = A.link ? '<a href="' + esc(A.link) + '">' + m + "</a>" : m;
+        };
         set(); if (A.messages.length > 1) setInterval(function () { i++; set(); }, 5000);
       }
     }
