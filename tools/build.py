@@ -322,8 +322,10 @@ story = head("Our Story | Dalaa by Aya",
   {drift("d-hero-a", 0.16, 30, -18, 0.34)}
   {drift("d-hero-b", -0.12, -24, 16, 0.26)}
   <div class="wrap">
-    <span class="eyebrow sx">Our story</span>
-    <h1 class="sx split">{words("Not just another")} <em class="w" style="--i:3"><span>modest</span></em> {words("clothing label.", 4)}</h1>
+    <span class="eyebrow sx">The Dalaa philosophy</span>
+    <h1 class="sx split">{words("Modesty, on your own terms.")}</h1>
+    <p class="lede sx" style="--d:3"><span class="arabic" style="font-size:1.2em">دلع</span> (Dalaa) is the feeling of being adored, pampered, a little spoiled and a little extra, in the best way. That's how I want you to feel in what you wear.</p>
+    <p class="lede sx" style="--d:4">Every piece is designed with intention, individuality and an appreciation for the details. Because modesty should never mean compromising on personal style.</p>
     <p class="script byline sx" style="--d:5;font-size:44px">with love, Aya</p>
   </div>
   <div class="cue" aria-hidden="true"><span>scroll</span><i></i></div>
@@ -334,18 +336,17 @@ story = head("Our Story | Dalaa by Aya",
   <div class="wrap">
     <div><span class="num sx">i. The struggle</span><h2 class="sx split">{words("Shopping was the unexpected obstacle.")}</h2>
       <p class="sx" style="--d:2">As a Muslim girl growing up in the West, alongside all the other challenges young diaspora face, I was introduced to one I did not expect to have: shopping.</p>
-      <p class="sx" style="--d:3">Finding clothes suiting my preferences was a challenge.</p>
-      <p class="sx" style="--d:4">Walking into a store and finding a stylish full-length top, or a dress that ticks every box? Nearly impossible.</p></div>
+      <p class="sx" style="--d:3">Finding clothes suiting my preferences was a challenge.</p></div>
   </div>
 </section>
 
-<section class="chapter alt flip">
+<section class="chapter alt flip no-vis">
   <span class="ghost" data-speed="-0.14" aria-hidden="true">ii</span>
   {drift("d-ch2", 0.2, 50, 12, 0.2)}
   <div class="wrap">
-    <div class="vis sx">{ph("storyFrustration", "Your photo goes here", "t-cream", "A Dalaa piece")}</div>
     <div><span class="num sx">ii. The frustration</span><h2 class="sx split">{words("The same designs. The same nudes.")}</h2>
-      <p class="sx" style="--d:2">With Australian modest-wear, there are common themes seen across the board. The identical nude palettes and very familiar silhouettes that seem to be copy-pasted from brand to brand.</p></div>
+      <p class="sx" style="--d:2">The modest options available just did not speak to me.</p>
+      <p class="sx" style="--d:3">Not only does the lack of options add friction for people who are beginning their modesty journey. This also highlighted to me the lack of options for those seeking more coverage and have exquisite taste.</p></div>
   </div>
 </section>
 
@@ -355,25 +356,14 @@ story = head("Our Story | Dalaa by Aya",
   <div class="wrap"><p class="lit">Clothing at my own accord.</p></div>
 </section>
 
-<section class="chapter">
+<section class="chapter no-vis">
   <span class="ghost" data-speed="-0.14" aria-hidden="true">iii</span>
   <div class="glow g3" aria-hidden="true"></div>
   <div class="wrap">
-    <div class="vis sx">{ph("storyHands", "Your photo goes here", "arch t-fuchsia", "Rolls of satin fabric on a shelf")}</div>
     <div><span class="num sx">iii. Taking matters into my own hands</span><h2 class="sx split">{words("So I made what I wanted.")}</h2>
       <p class="sx" style="--d:2">Not only does the lack of options add friction for people who are beginning their modesty journey. This also highlighted to me the lack of options for those seeking more coverage and have exquisite taste. That’s why I created Dalaa.</p>
       <p class="sx" style="--d:3">I stopped waiting for someone else to design it. I created the clothes I wanted to wear myself.</p>
       <p class="sx" style="--d:4">I'm sure this isn't an issue I alone face, and it's something I feel obligated to share with you.</p></div>
-  </div>
-</section>
-
-<section class="chapter alt philosophy flip solo">
-  <span class="ghost" data-speed="-0.14" aria-hidden="true">iv</span>
-  {drift("d-ch4", -0.18, -40, -14, 0.2)}
-  <div class="wrap">
-    <div><span class="num sx">iv. The Dalaa philosophy</span><h2 class="sx split">{words("Modesty, on your own terms.")}</h2>
-      <p class="sx" style="--d:2"><span class="arabic" style="font-size:1.2em">دلع</span> (Dalaa) is the feeling of being adored, pampered, a little spoiled and a little extra, in the best way. That's how I want you to feel in what you wear.</p>
-      <p class="sx" style="--d:3">Every piece is designed with intention, individuality and an appreciation for the details. Because modesty should never mean compromising on personal style.</p></div>
   </div>
 </section>
 

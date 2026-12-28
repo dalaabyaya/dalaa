@@ -83,6 +83,8 @@
   animation:neon 6s steps(1,end) 2.6s infinite}
 @keyframes neon{0%,17%,21%,61%,64%,100%{opacity:1}19%,62.5%{opacity:.78}}
 .story-dark .story-hero .byline{color:var(--glow);text-shadow:0 0 18px rgba(201,166,228,.7)}
+.story-dark .story-hero .lede{color:var(--ink-dim);font-size:19px;max-width:52ch;margin:18px auto 0}
+.story-dark .story-hero h1 + .lede{margin-top:30px}
 .cue{position:absolute;left:0;right:0;bottom:28px;z-index:1;display:flex;flex-direction:column;align-items:center;gap:10px;
   font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:rgba(238,233,246,.6);pointer-events:none}
 .cue i{width:1px;height:54px;background:linear-gradient(var(--glow),transparent);transform-origin:top;animation:cue 2.4s ease-in-out infinite}
